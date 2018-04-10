@@ -170,6 +170,12 @@ function doSomething() {
   try { }catch{ }             // BAD; Missing spaces before and after `catch` keyword
   for (idx of arr) { ... }    // GOOD
   try { } catch { }           // GOOD
+
+  // Scope Operator (dot `.`)
+  obj . key1                  // BAD; No spaces before or after dot
+  obj. key1                   // BAD; No space after dot
+  obj .key1                   // BAD; No space before dot
+  obj.key1                    // GOOD
 ```
 
 ### New Lines
