@@ -158,8 +158,11 @@ function doSomething() {
     key2 : 2,                 // BAD; No space after key name
     key3: 3,                  // GOOD
     key10:     10,            // OK; Extra spaced allowed so values align
-    key100:   100,            // ...
+    key100:   100,            // -- Be Consistent
     key1000: 1000             // ...
+    key20:   20,              // OK; Extra spaced allowed so values align
+    key200:  200,             // -- Be Consistent
+    key2000: 2000             // ...
   }
 
   // Keywords -- Applies to all keywords
