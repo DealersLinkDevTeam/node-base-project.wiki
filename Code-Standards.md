@@ -81,20 +81,20 @@ function doSomething() {
   * Function declarations should have no spaces between the function name and the function signature.
   * One or more spaces should appear after the colon for a object key, but no space should be used between the key and the colon.
   * Keywords should have spaces on either side unless they begin a statement or line, in which case they should be followed by a space
-  * No spaces should appear after the scope (dot `.`) operator when separating properties
+  * No spaces should appear around the scope (dot `.`) operator when separating properties
   * Semicolons that appear on the same line as multiple statements should have no spaces before and one space after.
   * Blocks that begin on the same line as another statement should have a single space before the block start (`{`).
   * No spaces should appear immediately inside parentheses between the parens and the contents.
   * Infix operators should have spaces on both sides of the operator.
   * Word-based unary operators should have spaces on both sides of the operator.
   * Symbol-based unary operators should have no spaces on either side of the operator.
-  * Comments should begin with at least one space
+  * Comments should begin with at least one space, block comments should end with at least one space
   * Colons inside switch-case statements should have no space before and a single-space or newline after.
+  * Template Expressions should have no spaces immediately inside the curly braces.
   * Template tagged literals should have no spaces between the tag and the backtick (\`).
   * Arrow notation should have spaces on each side of the arrow.
-  * Generator functions should have a space before the star (`*`) and no space after the star.
   * The rest/spread operator (`...`) should only have a space before it when in a list, but not other spacing otherwise.
-  * Template Expressions should have no spaces immediately inside the curly braces.
+  * Generator functions should have a space before the star (`*`) and no space after the star.
   * Yield statements with a start should have a space before the star (`*`) and no space after the star.
 
 ```js
@@ -152,7 +152,7 @@ function doSomething() {
   doSomething ();             // BAD; No space after function name and before parens
   doSomething();              // GOOD
 
-  // Keys in Object Literals
+  // Keys Object Literal Colons
   let obj = {
     key1 :1,                  // BAD; No space after key name, missing space after colon
     key2 : 2,                 // BAD; No space after key name
@@ -176,6 +176,75 @@ function doSomething() {
   obj. key1                   // BAD; No space after dot
   obj .key1                   // BAD; No space before dot
   obj.key1                    // GOOD
+
+  // Semicolons (on same line)
+  for (let itr = 1 ;itr < 10 ;itr++) { ... }      // BAD; No space before semicolon; missing space after semicolon
+  for (let itr = 1 ; itr < 10 ; itr++) { ... }    // BAD; No space before semicolon
+  for (let itr = 1; itr < 10; itr++) { ... }      // GOOD
+
+  // Parenthesis (Parens)
+  ( doSomething() );          // BAD; No spaces immediately inside parens `()`
+  (doSomething() );           // BAD; No space immediately before closing parens `)`
+  ( doSomething());           // BAD; No space immediately after opening parens `(`
+  (doSomething());            // GOOD
+
+  // Infix Operators
+  a=a+b;                      // BAD; No spaces immediately surrounding infix operators
+  a =a +b;                    // BAD; No space following infix operators
+  a= a+ b;                    // BAD; No space prior to infix operators
+  a = a + b;                  // GOOD
+
+  // Unary Word Operators
+  let x =newWidget();         // BAD; No spaces immediately surrounding unary word operator
+  let x =new Widget();        // BAD; No space immediately prior to unary word operator
+  let x = newWidget();        // BAD; No space immediately following unary word operator
+  let x = new Widget();       // GOOD
+
+  // Unary Symbol Operators
+  x ++;                       // BAD; No space immediately prior to unary operator
+  ++ x;                       // BAD; No space immediately following unary operator
+  x++;                        // GOOD
+  ++x;                        // GOOD
+
+  // Comments
+  //Bad Line                  // BAD; No space immediate after comment beginning
+  /*Bad Block*/               // BAD; No space immediate after comment beginning
+  /* Bad Block*/              // BAD; No space immediate before block comment end
+  // Good Line                // GOOD
+  /* Good Block */            // GOOD
+
+  // Switch-Case Colons
+  switch(x) {
+    case 1 :break;            // BAD; No space before colon, missing space after colon
+    case 2 : break;           // BAD; No space before colon
+    case 3: break;            // GOOD
+  }
+
+  // Template Expressions
+  let str = `${ x }`;         // BAD; No spaces immediately inside expression (`${ }`)
+  let str = `${x }`;          // BAD; No space immediately before expression close (`}`)
+  let str = `${ x}`;          // BAD; No space immediately after expression open (`${`)
+  let str = `${x}`;           // GOOD
+
+  // Template Tagged Literals
+  func `Stuff`;               // BAD; No space between tag and template literal
+  func`Stuff`;                // GOOD
+
+  // Arrow Notation
+  ()=>{ ... }                 // BAD; Missing spaces to each side of the arrow (`=>`)
+  ()=> { ... }                // BAD; Missing space before the arrow (`=>`)
+  () =>{ ... }                // BAD; Missing space after the arrow (`=>`)
+  () => { ... }               // GOOD
+
+  // Rest / Spread Operator (`...`)
+  let [x, y,... z] = obj;       // BAD; Missing space before and no space after spread operator
+  let [x, y,...z] = obj;        // BAD; Missing space before spread operator
+  let [x, y, ...z] = obj;       // GOOD
+  w = function(x, y,... z) { }  // BAD; Missing space before and no space after rest operator
+  w = function(x, y,...z) { }   // BAD; Missing space before rest operator
+  w = function(x, y, ...z) { }  // GOOD
+
+  // Generator/Yield Star `*` Operator
 ```
 
 ### New Lines
