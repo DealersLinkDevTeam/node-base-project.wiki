@@ -1,12 +1,14 @@
 # Code Standards
 The following is an outline of the basic code standards as recommended by the ES6 Style Guide and supplemented by the
-AirBnB style guide in places where the ES6 style guide only makes recommendations for purposes of consistent code.
+AirBnB style guide in places where the ES6 style guide only makes recommendations for the purposes of consistent code.
 
-The purpose of this code style is to ensure the following:
-  * Consistent style code regardless of author
-  * Ease of maintainability when reading through code and calculating diffs
+In general, this code style guide exists to ensure the following:
+  * Consistent style code regardless of the author
+  * Ease of maintainability when reading through a codebase or calculating diffs
   * Enforcement of coding best practices for code structure and performance
-  * Ease of acquiring and on-boarding new talent
+  * Ease of acquiring and onboarding new talent
+
+The ES6 Style Guide and AirBnB Style Guides are used to ensure that code conforms to the leading industry standards which are used by the majority of Node developers within the Software industry. 
 
 ## Naming and Usage
   * Identifiers must be at least 2 characters in length, but no more than 40 characters in length.
@@ -18,9 +20,10 @@ The purpose of this code style is to ensure the following:
 
 ```js
   // Bad
-  let x = 1;                                                  // Too short
-  let AVeryLongButOtherwisePerfectlyLegalVariableName = 1;    // Too long
-  let WidgetFactoryMethod = (() => { return new Widget(); }); // Bad, this is a design pattern descriptor
+  let x = 1;                                                  // BAD; too short
+  let AVeryLongButOtherwisePerfectlyLegalVariableName = 1;    // BAD; too long
+  let WidgetFactoryMethod = (() => { return new Widget(); }); // BAD; this is a design pattern descriptor
+  let snake_case_variable = 1                                 // BAD; variable is not camelcase
   // OK but not descriptive
   let _x = 1;
   let y_ = 2;
