@@ -35,6 +35,39 @@ The ES6 Style Guide and AirBnB Style Guides are used to ensure that code conform
   }
 ```
 
+## Development Methodologies
+Effort should be made to make use of JavaScripts (ES6) [Functional Programming Methodologies](https://www.youtube.com/watch?v=BMUiFMZr7vk&list=PL0zVEGEvSaeEd9hlmCXrk5yUyqUag-n84) and high-level functions.
+
+For example, use of `filter`, `map`, and `reduce` can greatly simplify code by removing cumbersome `for` loops to
+iterate through arrays and objects.
+
+Take for example the following code using control structures:
+```js
+let animals = [
+  { name: 'Fluffy', species: 'Bunny', age: 1 },
+  { name: 'Cujo', species: 'Dog', age: 10 },
+  { name: 'Buddy', species: 'Dog', age: 5 },
+  { name: 'Mr. Bigglesworth', species: 'Cat', age: 10 }
+];
+
+let dogs = [];
+let names = [];
+let totalAge = 0;
+for (let itr = 0; itr < animals.length; itr++) {
+  let anim = animals[itr];
+  if (anim.species === 'Dog') { dogs.push(anim); }
+  names.push(anim.name);
+  totalAge += anim.age;
+}
+```
+
+It can be written functionally as follows:
+```js
+let dogs = animals.filter((animal) => { return animal.species === 'Dog'; });
+let names = animals.map((animal) => { return animal.name; });
+let totalAge = animals.reduce((sum, animal) => { return sum + animal.age; }, 0);
+```
+
 ## Structure and Formatting
 
 ### File Beginning
@@ -46,6 +79,33 @@ The first line of the file should be a comment that contains the relative path t
 
 ```js
 // ./app/lib/base.js
+```
+
+### Comment Blocks
+Large comments should use the JSDocs comment format when providing information.
+```js
+
+/*
+ * Some information
+ * More Information
+ */
+```
+
+### Internal Code Documentation
+[JSDoc](http://usejsdoc.org/) style comments should appear before `class` and `function` declarations when automatic
+documentation is desireable.
+
+```js
+/**
+ * @param {!Object} params - The object containing all Controller parameters.
+ * @example
+ * let widget = new Widget({});
+ */
+class Widget {
+  constructor(param) {
+
+  }
+}
 ```
 
 ### Indenting
