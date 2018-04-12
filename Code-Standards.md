@@ -8,7 +8,7 @@ In general, this code style guide exists to ensure the following:
   * Enforcement of coding best practices for code structure and performance
   * Ease of acquiring and onboarding new talent
 
-The ES6 Style Guide and AirBnB Style Guides are used to ensure that code conforms to the leading industry standards which are used by the majority of Node developers within the Software industry. 
+The ES6 Style Guide and AirBnB Style Guides are used to ensure that code conforms to the leading industry standards which are used by the majority of Node developers within the Software industry.
 
 ## Naming and Usage
   * Identifiers must be at least 2 characters in length, but no more than 40 characters in length.
@@ -74,28 +74,28 @@ function doSomething() {
   * Tabs are no allowed in the code outside of string literals
   * Tabs and spaces should not be mixed
   * Irregular whitespace characters (e.g. non-breaking space, mathematical short-space, etc.) are not allowed in code outside of string literals and comments.
-  * Consecutive spaces are not allowed in regular expressions (use a quantifier expression instead).
   * Consecutive spaces are not allowed in blocks of code outside of string literals and comments
-  * No spaces should appear immediately inside array literal notations between the brackets and tokens.
-  * Spaces should appear immediately inside single-line blocks between the braces and the contents of the block.
+  * Comments should begin with at least one space, block comments should end with at least one space
   * Commas should have have no space before them and a single space after them.
-  * No spaces should appear immediately inside computed properties between the brackets and the value.
-  * Function calls should have no spaces between the function name and the parameter body.
-  * Function declarations should have no spaces between the function name and the function signature.
-  * One or more spaces should appear after the colon for a object key, but no space should be used between the key and the colon.
-  * Keywords should have spaces on either side unless they begin a statement or line, in which case they should be followed by a space
-  * No spaces should appear around the scope (dot `.`) operator when separating properties
   * Semicolons that appear on the same line as multiple statements should have no spaces before and one space after.
   * Blocks that begin on the same line as another statement should have a single space before the block start (`{`).
+  * Spaces should appear immediately inside single-line blocks between the braces and the contents of the block.
   * No spaces should appear immediately inside parentheses between the parens and the contents.
+  * No spaces should appear immediately inside array literal notations between the brackets and tokens.
+  * No spaces should appear immediately inside computed properties between the brackets and the value.
+  * One or more spaces should appear after the colon for a object key, but no space should be used between the key and the colon.
+  * Colons inside switch-case statements should have no space before and a single-space or newline after.
+  * No spaces should appear around the scope (dot `.`) operator when separating properties
   * Infix operators should have spaces on both sides of the operator.
   * Word-based unary operators should have spaces on both sides of the operator.
   * Symbol-based unary operators should have no spaces on either side of the operator.
-  * Comments should begin with at least one space, block comments should end with at least one space
-  * Colons inside switch-case statements should have no space before and a single-space or newline after.
-  * Template Expressions should have no spaces immediately inside the curly braces.
-  * Template tagged literals should have no spaces between the tag and the backtick (\`).
+  * Consecutive spaces are not allowed in regular expressions (use a quantifier expression instead).
+  * Keywords should have spaces on either side unless they begin a statement or line, in which case they should be followed by a space
+  * Function declarations should have no spaces between the function name and the function signature.
+  * Function calls should have no spaces between the function name and the parameter body.
   * Arrow notation should have spaces on each side of the arrow.
+  * Template tagged literals should have no spaces between the tag and the backtick (\`).
+  * Template Expressions should have no spaces immediately inside the curly braces.
   * The rest/spread operator (`...`) should only have a space before it when in a list, but not other spacing otherwise.
   * Generator functions should have a space before the star (`*`) and no space after the star.
   * Yield statements with a start should have a space before the star (`*`) and no space after the star.
@@ -107,58 +107,64 @@ function doSomething() {
   /* Lots  of  Spaces */      // OK; Consecutive spaces within a comment
   let str = 'Some  Thing';    // OK; Consecutive spaces inside a string
 
+  // Comments
+  //Bad Line                  // BAD; Should have a space immediate after comment beginning
+  /*Bad Block*/               // BAD; Should have a space immediate after comment beginning
+  /* Bad Block*/              // BAD; Should have a space immediate before block comment end
+  // Good Line                // GOOD
+  /* Good Block */            // GOOD
+
+  // Commas
+  let x ,y;                   // BAD; Should have no space prior to comma & a space following comma
+  let z , w;                  // BAD; Should have no space prior to comma
+  let a, b;                   // GOOD
+
+  // Semicolons (on same line)
+  for (let itr = 1 ;itr < 10 ;itr++) { ... }      // BAD; Should have no space before semicolon & a space after semicolon
+  for (let itr = 1 ; itr < 10 ; itr++) { ... }    // BAD; Should have no space before semicolon
+  for (let itr = 1; itr < 10; itr++) { ... }      // GOOD
+
+  /* Curly Brace Usage '{}' */
   // Blocks
-  if (str){                   // BAD; Missing space prior to block beginning
+  if (str){                   // BAD; Should have a space prior to block beginning
   }
 
   if (str) {                  // GOOD
   }
-
-  // Regular Expressions
-  let re = /    /g;           // BAD; Consecutive Spaces in a Regular Expressions
-  let re = / {4}/g;           // GOOD; quantifier expression for number of spaces
-
-  // Array Literals
-  let arr = [ 1, 2, 3 ];      // BAD; No spaces immediately inside brackets '[ ]'
-  let arr = [1, 2, 3 ];       // BAD; No space immediately prior to the closing bracket ']'
-  let arr = [ 1, 2, 3];       // BAD; No space immediately after the opening bracket '['
-  let arr = [1, 2, 3];        // GOOD
-
   // Single-line Blocks
-  if (str) {doSomething();}   // BAD; Missing spaces immediately inside curly braces '{ }'
-  if (str) {doSomething(); }  // BAD; Missing space immediately after opening curly brace '{'
-  if (str) { doSomething();}  // BAD; Missing space immediately prior to the closing curly brace '}'
-  if (str){ doSomething(); }  // BAD; Missing space before block beginning
+  if (str) {doSomething();}   // BAD; Should have spaces immediately inside curly braces '{ }'
+  if (str) {doSomething(); }  // BAD; Should have a space immediately after opening curly brace '{'
+  if (str) { doSomething();}  // BAD; Should have a space immediately prior to the closing curly brace '}'
+  if (str){ doSomething(); }  // BAD; Should have a space before block beginning
   if (str) { doSomething(); } // GOOD
 
-  // Commas
-  let x ,y;                   // BAD; No space prior to comma, missing space following comma
-  let z , w;                  // BAD; No space prior to comma
-  let a, b;                   // GOOD
+  // Parenthesis Usage '()'
+  ( doSomething() );          // BAD; Should have no spaces immediately inside parens `()`
+  (doSomething() );           // BAD; Should have no space immediately before closing parens `)`
+  ( doSomething());           // BAD; Should have no space immediately after opening parens `(`
+  (doSomething());            // GOOD
 
+  /* Bracket Usage '[]' */
+  // Array Literals
+  let arr = [ 1, 2, 3 ];      // BAD; Should have no spaces immediately inside brackets '[ ]'
+  let arr = [1, 2, 3 ];       // BAD; Should have no space immediately prior to the closing bracket ']'
+  let arr = [ 1, 2, 3];       // BAD; Should have no space immediately after the opening bracket '['
+  let arr = [1, 2, 3];        // GOOD
   // Computed Properties
-  let val = arr [ key ];      // BAD; No space after object/array; No spaces immediately inside brackets '[ ]'
-  let val = arr [ key];       // BAD; No space after object/array; No spaces immediately after opening bracket '['
-  let val = arr [key ];       // BAD; No space after object/array; No spaces immediately before closing bracket ']'
-  let val = arr [key];        // BAD; No space after object/array
-  let val = arr[ key ];       // BAD; No spaces immediately inside brackets '[ ]'
-  let val = arr[ key];        // BAD; No spaces immediately after opening bracket '['
-  let val = arr[key ];        // BAD; No spaces immediately before closing bracket ']'
+  let val = arr [ key ];      // BAD; Should have no space after object/array identifier & no spaces immediately inside brackets '[ ]'
+  let val = arr [ key];       // BAD; Should have no space after object/array identifier & no spaces immediately after opening bracket '['
+  let val = arr [key ];       // BAD; Should have no space after object/array identifier & no spaces immediately before closing bracket ']'
+  let val = arr [key];        // BAD; Should have no space after object/array identifier
+  let val = arr[ key ];       // BAD; Should have no spaces immediately inside brackets '[ ]'
+  let val = arr[ key];        // BAD; Should have no spaces immediately after opening bracket '['
+  let val = arr[key ];        // BAD; Should have no spaces immediately before closing bracket ']'
   let val = arr[key];         // GOOD
 
-  // Function Declarations
-  function doSomething (){ }  // BAD; No space after function name and parameters
-  function doSomething(){ }   // BAD; Missing space before block beginning
-  function doSomething() { }  // GOOD
-
-  // Function Calls
-  doSomething ();             // BAD; No space after function name and before parens
-  doSomething();              // GOOD
-
+  /* Colon Usage ':' */
   // Keys Object Literal Colons
   let obj = {
-    key1 :1,                  // BAD; No space after key name, missing space after colon
-    key2 : 2,                 // BAD; No space after key name
+    key1 :1,                  // BAD; Should have space after key name & a space after colon
+    key2 : 2,                 // BAD; Should have space after key name
     key3: 3,                  // GOOD
     key10:     10,            // OK; Extra spaced allowed so values align
     key100:   100,            // -- Be Consistent
@@ -167,103 +173,285 @@ function doSomething() {
     key200:  200,             // -- Be Consistent
     key2000: 2000             // ...
   }
-
-  // Keywords -- Applies to all keywords
-  for(idx of arr) { ... }     // BAD; Missing space after `for` keyword
-  try { }catch{ }             // BAD; Missing spaces before and after `catch` keyword
-  for (idx of arr) { ... }    // GOOD
-  try { } catch { }           // GOOD
-
-  // Scope Operator (dot `.`)
-  obj . key1                  // BAD; No spaces before or after dot
-  obj. key1                   // BAD; No space after dot
-  obj .key1                   // BAD; No space before dot
-  obj.key1                    // GOOD
-
-  // Semicolons (on same line)
-  for (let itr = 1 ;itr < 10 ;itr++) { ... }      // BAD; No space before semicolon; missing space after semicolon
-  for (let itr = 1 ; itr < 10 ; itr++) { ... }    // BAD; No space before semicolon
-  for (let itr = 1; itr < 10; itr++) { ... }      // GOOD
-
-  // Parenthesis (Parens)
-  ( doSomething() );          // BAD; No spaces immediately inside parens `()`
-  (doSomething() );           // BAD; No space immediately before closing parens `)`
-  ( doSomething());           // BAD; No space immediately after opening parens `(`
-  (doSomething());            // GOOD
-
-  // Infix Operators
-  a=a+b;                      // BAD; No spaces immediately surrounding infix operators
-  a =a +b;                    // BAD; No space following infix operators
-  a= a+ b;                    // BAD; No space prior to infix operators
-  a = a + b;                  // GOOD
-
-  // Unary Word Operators
-  let x =newWidget();         // BAD; No spaces immediately surrounding unary word operator
-  let x =new Widget();        // BAD; No space immediately prior to unary word operator
-  let x = newWidget();        // BAD; No space immediately following unary word operator
-  let x = new Widget();       // GOOD
-
-  // Unary Symbol Operators
-  x ++;                       // BAD; No space immediately prior to unary operator
-  ++ x;                       // BAD; No space immediately following unary operator
-  x++;                        // GOOD
-  ++x;                        // GOOD
-
-  // Comments
-  //Bad Line                  // BAD; No space immediate after comment beginning
-  /*Bad Block*/               // BAD; No space immediate after comment beginning
-  /* Bad Block*/              // BAD; No space immediate before block comment end
-  // Good Line                // GOOD
-  /* Good Block */            // GOOD
-
   // Switch-Case Colons
   switch(x) {
-    case 1 :break;            // BAD; No space before colon, missing space after colon
-    case 2 : break;           // BAD; No space before colon
+    case 1 :break;            // BAD; Should have no space before colon and a space after colon
+    case 2 : break;           // BAD; Should have no space before colon
     case 3: break;            // GOOD
   }
 
-  // Template Expressions
-  let str = `${ x }`;         // BAD; No spaces immediately inside expression (`${ }`)
-  let str = `${x }`;          // BAD; No space immediately before expression close (`}`)
-  let str = `${ x}`;          // BAD; No space immediately after expression open (`${`)
-  let str = `${x}`;           // GOOD
+  // Scope Operator (dot `.`)
+  obj . key1                  // BAD; Should have no spaces before or after dot
+  obj. key1                   // BAD; Should have no space after dot
+  obj .key1                   // BAD; Should have no space before dot
+  obj.key1                    // GOOD
 
-  // Template Tagged Literals
-  func `Stuff`;               // BAD; No space between tag and template literal
-  func`Stuff`;                // GOOD
+  // Infix Operators
+  a=a+b;                      // BAD; Should have spaces immediately surrounding infix operators
+  a =a +b;                    // BAD; Should have a space following infix operators
+  a= a+ b;                    // BAD; Should have a space prior to infix operators
+  a = a + b;                  // GOOD
+
+  // Unary Word Operators
+  let x =newWidget();         // BAD; Should have spaces immediately surrounding unary word operator
+  let x =new Widget();        // BAD; Should have a space immediately prior to unary word operator
+  let x = newWidget();        // BAD; Should have a space immediately following unary word operator
+  let x = new Widget();       // GOOD
+
+  // Unary Symbol Operators
+  x ++;                       // BAD; Should have no space immediately prior to unary operator
+  ++ x;                       // BAD; Should have no space immediately following unary operator
+  x++;                        // GOOD
+  ++x;                        // GOOD
+
+  // Regular Expressions
+  let re = /    /g;           // BAD; Consecutive Spaces in a Regular Expressions
+  let re = / {4}/g;           // GOOD; Uses quantifier expression for number of spaces
+
+  // Keywords -- Applies to all keywords
+  for(idx of arr) { ... }     // BAD; Should have a space after `for` keyword
+  try { }catch{ }             // BAD; Should have a spaces before and after `catch` keyword
+  for (idx of arr) { ... }    // GOOD
+  try { } catch { }           // GOOD
+
+  // Function Declarations
+  function doSomething (){ }  // BAD; Should have no space after function name and parameters
+  function doSomething(){ }   // BAD; Should have a space before block beginning
+  function doSomething() { }  // GOOD
+
+  // Function Calls
+  doSomething ();             // BAD; Should have no space after function name and before parens
+  doSomething();              // GOOD
 
   // Arrow Notation
-  ()=>{ ... }                 // BAD; Missing spaces to each side of the arrow (`=>`)
-  ()=> { ... }                // BAD; Missing space before the arrow (`=>`)
-  () =>{ ... }                // BAD; Missing space after the arrow (`=>`)
+  ()=>{ ... }                 // BAD; Should have spaces to each side of the arrow (`=>`)
+  ()=> { ... }                // BAD; Should have a space before the arrow (`=>`)
+  () =>{ ... }                // BAD; Should have a space after the arrow (`=>`)
   () => { ... }               // GOOD
 
+  // Template Tagged Literals
+  func `Stuff`;               // BAD; Should have no space between tag and template literal
+  func`Stuff`;                // GOOD
+
+  // Template Expressions
+  let str = `${ x }`;         // BAD; Should have no spaces immediately inside expression (`${ }`)
+  let str = `${x }`;          // BAD; Should have no space immediately before expression close (`}`)
+  let str = `${ x}`;          // BAD; Should have no space immediately after expression open (`${`)
+  let str = `${x}`;           // GOOD
+
   // Rest / Spread Operator (`...`)
-  let [x, y,... z] = obj;       // BAD; Missing space before and no space after spread operator
-  let [x, y,...z] = obj;        // BAD; Missing space before spread operator
+  let [x, y,... z] = obj;       // BAD; Should have a space before and no space after spread operator
+  let [x, y,...z] = obj;        // BAD; Should have a space before spread operator
   let [x, y, ...z] = obj;       // GOOD
-  w = function(x, y,... z) { }  // BAD; Missing space before and no space after rest operator
-  w = function(x, y,...z) { }   // BAD; Missing space before rest operator
+  w = function(x, y,... z) { }  // BAD; Should have a space before and no space after rest operator
+  w = function(x, y,...z) { }   // BAD; Should have a space before rest operator
   w = function(x, y, ...z) { }  // GOOD
 
   // Generator/Yield Star `*` Operator
+  function* generator() { }     // BAD; Should have a space before the star and no space after star
+  function * generator() { }    // BAD; Should have no space after star
+  function *generator() { }     // GOOD;
 ```
 
 ### New Lines
   * Files must end with a single newline
   * Files may begin with a single newline
   * No more than two consecutive newlines anywhere in the file
-  * Linebreaks should use Unix-style (`\n`)
-  * When separating lines with operators, the operator should appear at the end of lines before the newline character.
-  * When separating properties or operator chains, the dot should appear at the beginning line after the newline character.
-  * Method chains longer than 2 in length must have the entire chain reformatted onto new lines.
-  * When it is necessary to separate array literals on newlines, the brackets and each token should appear on their own separate newlines.
-  * Non-single-line blocks should use the `One-True-Brace-Style` where block openings are followed by a newline and block closings are started on their own new line. Additional statements should follow the closing brace and the above guidelines if additional blocks are used.
-  * When separating lists of properties or variable declarations, commas should appear at the end of lines before the newline character.
-  * When it is necessary to separate lists of parameters in a function declarations, the parens and each parameter should appear on their own separate newlines.
+  * Line breaks should use Unix-style (`\n`)
   * Block comments (`/* */`) should be preceded with a newline
+  * When separating lists of properties or variable declarations, commas should appear at the end of lines before the newline character.
   * Object literals must be contained in a single-line or be separated as a list of properties on each on its own newline
+  * When it is necessary to separate array literals on newlines, the brackets and each token should appear on their own separate newlines.
+  * When it is necessary to separate lists of parameters in a function declarations, the parens and each parameter should appear on their own separate newlines.
+  * When separating lines with operators, the operator should appear at the end of lines before the newline character.
+  * When separating properties or method chains, the dot should appear at the beginning line after the newline character.
+  * Method chains longer than 2 in length must have the entire chain reformatted onto new lines.
+  * Non-single-line blocks should use the `One-True-Brace-Style` where block openings are followed by a newline and block closings are started on their own new line. Additional statements should follow the closing brace and the above guidelines if additional blocks are used.
+
+```js
+// (bof)
+// ... optional blank line (unix-newline)  \n
+
+/* Commas Usage (Note the empty line before block comment here) */
+// Object Lists
+// BAD
+let obj1 = {              // Commas should end, not start lines
+          x: 1        
+        , y: 2
+      };
+
+let obj2 = {  x: 1, y: 2, // Inconsistent break up on lines and braces
+        z: 2, w: 1 };
+
+// GOOD
+let obja = { x: 1, y: 2 }
+let objb = {
+  x: 1,
+  y: 2,
+  z: 2,
+  w: 1
+}
+
+// Array lists
+// BAD
+let arr1 = [             // Commas should end, not start lines
+  1        
+, 2
+];
+
+let arr2 = [1,  2,      // Inconsistent break up on lines and braces
+  2, 1];
+
+// GOOD
+let arra = [1, 2];
+let arrb = [
+  1,
+  2,
+  2,
+  1
+];
+
+// Function Signatures
+// BAD
+function func1(                   // Commas should end, not start lines
+  param1             
+, param2
+) { }
+
+function func1(param1, param2,    // Inconsistent break up on lines and braces
+  param3, param4) {}
+
+// GOOD
+function funca(param1, param2) {}
+function funcb(
+  param1,
+  param2,
+  param3,
+  param4
+) { }
+
+
+// Operator Separation
+// BAD
+let _x_ = a               // Operators should end, not start lines
+        + b
+        + c
+        + d;
+
+let _y_ = a               // Inconsistent break up of operators some start lines, some end lines
+        + b +         
+          c + d;
+
+let _z_ = a + b +         // Inconsistent use of line-breaks each operator on a new line or none
+          c + d;
+// GOOD
+let _u_ = a + b + c + d;
+let _v_ = a +
+          b +
+          c +
+          d;
+
+// Method or Property Chains
+// BAD
+let prop1 = obj.            // Dot should appear at the beginning of a line for clarity of chaining
+  val1.
+  val2.
+  val3.
+  val4;
+
+let prop2 = obj.val1.val2.  // Inconsistent use of line breaks
+  .val3.val4;
+
+obj.                        // Dot should appear at the beginning of a line for clarity of chaining
+  func1().
+  func2().
+  func3();
+
+obj.func1().func2().func3();// Chain too long on same line (greater than 2)
+
+obj.func1().func2()         // Inconsistent use of line breaks
+  .func3().func4();
+
+// OK BUT NOT GOOD
+obj                         // Object appears on line by itself
+  .func1()
+  .func2()
+  .func3();
+
+// OK
+obj.func1().func2()         // Chaining can occur with consistent breaks after 2nd chain
+  .func3()
+  .func4();
+
+// GOOD
+let propa = obj.val1.val2.val3.val4;
+let propb = obj
+  .val1
+  .val2
+  .val3
+  .val4;
+
+obj.func1().func2();        // Two chain can appear on same line
+
+obj.func1()
+  .func2()
+  .func3()
+  .func4();
+
+// Block Usage
+// BAD
+// Stroustrup Formatting
+if (foo) {
+  bar();
+}
+else {
+  baz();
+}
+
+try {
+  fizz();
+}
+catch (err) {
+  buzz();
+}
+
+// Allman Formatting
+if (foo)
+{
+  bar();
+}
+else
+{
+  baz();
+}
+
+try
+{
+  fizz();
+}
+catch (err)
+{
+  buzz();
+}
+
+// GOOD
+// One True Brace Formatting
+if (foo) {
+  bar();
+} else {
+  baz();
+}
+
+try {
+  fizz();
+} catch (err) {
+  buzz();
+}
+
+// ... required blank line
+// (eof)
+```
+
 
 ## Variable Scoping
   * Variables should be scoped to the current block using `let` or `const`.
