@@ -595,65 +595,72 @@ The following section contains best coding practices and design patterns.
   * Require `yield` in generator functions
   * Require description when using `Symbol`
 
-### Poor Design
-  * No `console` or `debugger` code lines.
+### Poor Design and Bad Syntax
+  * No extra semicolons -- `a++;;`
+  * No expressions which do no alter execution state -- `0; {0}`
+  * No `console` or `debugger` code lines in production code.
   * No `alert`, `confirm`, or `prompt` code lines in client-side code
-  * No `void` code lines.
   * No use of `eval` or implicit `eval` functionality including:
       * `setTimeout()` with a string parameter
       * `setInterval()` with a string parameter
       * `execScript()`
       * `new Function(...)`
       * `javascript:` URLs
-  * No constant conditional structures -- `while (true) { }`
   * No duplications of identities in:
       * function arguments in function signatures -- `function foo(a, b, a) { }`
       * keys in object literals -- `obj = { a: 1, a: 1 }`
       * cases in `switch` statements
       * class members -- `class Foo { bar() { }; bar() { }; }`
-  * No empty conditional or control blocks -- `if (foo) { }` -- without comments
-  * No empty character class in Regular Expressions -- `/^abc[]/`
-  * No control characters in Regular Expressions -- `\x18`
-  * No invalid Regular Expressions
+  * No Regular expression irreularities, including:
+      * empty character class in Regular Expressions -- `/^abc[]/`
+      * ASCII control characters in Regular Expressions -- `\x18`
+      * invalid Regular Expressions
   * No useless escape characters in Strings, templates, and Regular Expressions -- `"\'"`, `'\"'`, `/\@/`, etc.
-  * No exception reassignment in `catch` blocks -- `catch(err) { err = 1; }`
-  * No extra boolean cast -- `if (Boolean(foo))`
-  * No extra semicolons -- `a++;;`
-  * No function reassignment -- `function foo() { }; foo = bar;`
-  * No variable declarations within `switch-case` blocks
-  * No `else` statement when the `if` statement performs a `return` as the `else` statement is redundant.
-  * No lonely `if` statement inside of an `else` statement -- use `else if` insteads
-  * No empty functions without a comment -- `function foo { }`
-  * No empty destructuring patters -- `let {} = foo; let [] = foo`
-  * No case fallthrough without a comment -- `switch(x) { case a: doSomething(); case b: doSomething(); break; }`
-  * No floating decimals -- `let [x, y, z] = [.5, 2., -.7]`
-  * No use of `this` outside classes or class-like objects
-  * No `new Object` declarations
-  * No `new Symbol` declarations
-  * No function declarations within loops -- `for (let x = 0; x < 10; x++) { (function() { return x; })(); }`
-  * No `throw` of literal values -- `throw 1;` -- `Error` or an object should be thrown
+  * No unusual declarations, including:
+      * variable declarations within `switch-case` blocks
+      * function declarations within loops -- `for (let x = 0; x < 10; x++) { (function() { return x; })(); }`
+      * `new Object` declarations -- use `{}` object literal
+      * `new Symbol` declarations -- Symbol is not intended to be called as a constructor.
+  * No unusual or problematic reassignments, including:
+      * const reassignment -- `const a = 1; a = 2;`
+      * exception reassignment in `catch` blocks -- `catch(err) { err = 1; }`
+      * function reassignment -- `function foo() { }; foo = bar;`
+  * No empty uncommented blocks, including:
+      * empty functions without -- `function foo { }`
+      * empty conditional or control blocks -- `if (foo) { }`
+      * case fallthrough -- `switch(x) { case a: doSomething(); case b: doSomething(); break; }`
   * No unmodified loop conditions -- `foo = true; while (foo) { /* foo never modified */ }`
-  * No expressions which do no alter execution state -- `0; {0}`
-  * No `.call()` or `.apply()` code lines that do nothing -- `foo.call(undefined, 1,2, 3);`
+  * No constant conditional structures -- `while (true) { }`
+  * No lonely `if` statement inside of an `else` statement -- use `else if` insteads
+  * No `else` statement when the `if` statement performs a `return` as the `else` statement is redundant.
   * No `async` when `await` is missing
-  * No yoda conditions -- `if ('red' === color) { }`
+  * No use of `this` outside classes or class-like objects
   * No path concatination with `__dirname` or `__filename` -- `let fullPath = __dirname + '/foo.js';` -- use `path.join(__dirname, ...);` instead
-  * No multi-assign statements -- `let a = b = c = 5;`
-  * No unneeded ternary operators -- `let isYes = (answer === 1) ? true : false`
-  * No const assignment -- `const a = 1; a = 2;`
 
 ### Confusing Syntax and Gotchas
-  * Require use of `===` and `!==` instead of `==` and `!=`
-  * No comparisons for a literal `-0`
-  * No assignment operators in conditional structures -- `if (a = 1) { }`
-  * No Regular Expressions that looks like division -- `/=foo` -- use `/\=foo` instead
+  * No `void` code lines.
   * No unreachable code -- `function x() { return 1; let y = 1; }`
+  * No confusing syntax, including:
+      * absent parenthesis in `new <Class>` statements -- `new Person` -- It isn't entirely clear that the constructor is being called and isn't consistent.
+      * `new require('')` declarations -- It isn't clear if the required code returns a constructor
+      * Regular Expressions that looks like division -- `/=foo` -- use `/\=foo` instead
+      * unsafe negotiations -- `-a + b` -- did the author mean `b - a` or `-(a + b)`?
+      * confusing arrow function -- `var x = a => 1 ? 2 : 3;` did the author mean `function (a) { return 1 ? 2 : 3 };` or `var x = a >= 1 ? 2 : 3;`
+      * `.call()` or `.apply()` code lines that do nothing -- `foo.call(undefined, 1,2, 3);` -- did the author intend this to do nothing?
   * No unsafe `finally` in `try-catch` block -- `finally { throw new Error; }`
-  * No unsafe negotiations -- `-a + b` -- did the author mean `b - a` or `-(a + b)`?
-  * No comparison operators for `NaN` uses `isNaN` instead
-  * No `new require('')` declarations
-  * No absent parenthesis in `new` statements -- `new Person`
-  * No confusing arrow function -- `var x = a => 1 ? 2 : 3;` did the author mean `function (a) { return 1 ? 2 : 3 };` or `var x = a >= 1 ? 2 : 3;`
+  * No `throw` of literal values -- `throw 1;` -- `Error` or an object should be thrown
+  * No confusing comparison operations, including:
+      * use of `==` and `!=` -- use `===` and `!==` instead
+      * comparison of `NaN` -- uses `isNaN()` instead
+      * comparisons for a literal `-0`
+      * use of yoda conditions -- `if ('red' === color) { }`
+      * extra boolean cast -- `if (Boolean(foo))`
+      * unneeded ternary operators -- `let isYes = (answer === 1) ? true : false`
+      * assignment operators in conditional structures -- `if (a = 1) { }`
+  * No confusing assignment statments, including:
+      * floating decimals -- `let [x, y, z] = [.5, 2., -.7]`
+      * multi-assign statements -- `let a = b = c = 5;`
+      * empty destructuring patterns -- `let {} = foo; let [] = bar`
 
 ### Deprecations
   * No `caller` or `callee` code lines they are deprecated
