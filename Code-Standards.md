@@ -638,17 +638,18 @@ The following section contains best coding practices and design patterns.
   * No path concatination with `__dirname` or `__filename` -- `let fullPath = __dirname + '/foo.js';` -- use `path.join(__dirname, ...);` instead
 
 ### Confusing Syntax and Gotchas
-  * No `void` code lines.
-  * No unreachable code -- `function x() { return 1; let y = 1; }`
   * No confusing syntax, including:
+      * `void` code lines -- this returns a true `undefined` which is no longer needed in ES6. The behavior is nuanced and may confuse a developer who is not familiar with its quirks.
       * absent parenthesis in `new <Class>` statements -- `new Person` -- It isn't entirely clear that the constructor is being called and isn't consistent.
       * `new require('')` declarations -- It isn't clear if the required code returns a constructor
       * Regular Expressions that looks like division -- `/=foo` -- use `/\=foo` instead
       * unsafe negotiations -- `-a + b` -- did the author mean `b - a` or `-(a + b)`?
       * confusing arrow function -- `var x = a => 1 ? 2 : 3;` did the author mean `function (a) { return 1 ? 2 : 3 };` or `var x = a >= 1 ? 2 : 3;`
       * `.call()` or `.apply()` code lines that do nothing -- `foo.call(undefined, 1,2, 3);` -- did the author intend this to do nothing?
-  * No unsafe `finally` in `try-catch` block -- `finally { throw new Error; }`
-  * No `throw` of literal values -- `throw 1;` -- `Error` or an object should be thrown
+  * No code which can cause unexpected behaviors, including:
+      * unreachable code -- `function x() { return 1; let y = 1; }`
+      * unsafe `finally` statements within `try-catch` block -- `finally { throw new Error; }`
+      * `throw` of literal values -- `throw 1;` -- `Error` or an object should be thrown
   * No confusing comparison operations, including:
       * use of `==` and `!=` -- use `===` and `!==` instead
       * comparison of `NaN` -- uses `isNaN()` instead
