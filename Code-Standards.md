@@ -646,10 +646,9 @@ try {
   let foo = undefined;
 ```
 
-## Design Pattern
+## Best Practices
 The following section contains best coding practices and design patterns.
 
-### Best Practices
   * Comments with `TODO`, `FIXME`, `NOTE` should be removed before pushing to production
   * Recommend that cyclomatic complexity is kept under 15
   * Require used of valid `typeof` comparisons
@@ -675,7 +674,7 @@ The following section contains best coding practices and design patterns.
   * Require `yield` in generator functions
   * Require description when using `Symbol`
 
-### Poor Design and Bad Syntax
+## Poor Design and Bad Syntax
   * No extra semicolons -- `a++;;`
   * No labels -- `gotoLabel:`
   * No expressions which do no alter execution state -- `0; {0}`
@@ -720,7 +719,7 @@ The following section contains best coding practices and design patterns.
   * No use of `this` outside classes or class-like objects
   * No path concatenation with `__dirname` or `__filename` -- `let fullPath = __dirname + '/foo.js';` -- use `path.join(__dirname, ...);` instead
 
-### Confusing Syntax and Gotchas
+## Confusing Syntax and Gotchas
   * No confusing syntax, including:
       * `void` code lines -- this returns a true `undefined` which is no longer needed in ES6. The behavior is nuanced and may confuse a developer who is not familiar with its quirks.
       * absent parenthesis in `new <Class>` statements -- `new Person` -- It isn't entirely clear that the constructor is being called and isn't consistent.
@@ -746,7 +745,7 @@ The following section contains best coding practices and design patterns.
       * multi-assign statements -- `let a = b = c = 5;`
       * empty destructuring patterns -- `let {} = foo; let [] = bar`
 
-### Deprecations
+## Deprecations
   * No `caller` or `callee` -- deprecated in ES5
   * No use of `__iterator__` -- was 3rd party library deprecated in favor of iterator functions in ES5/ES6
   * No use of `__proto__` -- removed in ES3.1
