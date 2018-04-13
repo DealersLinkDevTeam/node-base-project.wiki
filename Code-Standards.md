@@ -91,10 +91,10 @@ bluebird.promisifyAll(redis.RedisClient.prototype);
 
 let cache = redis.createClient(...);
 // Nested Promises
-cache.get('Key')
+cache.getAsync('Key')
   .then((result) => {
     if (result) {
-      cache.get(result)
+      cache.getAsync(result)
         .then((inner_result) => {
           // Do Something
         })
@@ -110,12 +110,12 @@ cache.get('Key')
 This can be more cleanly written to remove the nesting as follows:
 ```js
 // Promise Chaining
-cache.get('Key')
+cache.getAsync('Key')
   .then((result) => {
-    if (result) {
-      return cache.get(result);
+    if (!result) {
+      return Promise.reject('No data');
     }
-    return null;
+    return cache.getAsync(result);
   })
   .then((result) => {
     // Do something
