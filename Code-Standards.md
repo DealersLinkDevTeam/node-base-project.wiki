@@ -79,7 +79,7 @@ let totalAge = animals.reduce((sum, animal) => { return sum + animal.age; }, 0);
 Effort should be made to use Promises and Promise chaining when possible instead of callbacks.  Further, when dealing
 with modules(libraries) which require connectivity of some form, but do not provide Promises, then the
 [Bluebird](https://www.npmjs.com/package/bluebird) `.promisify()` functionality should be used to create Promisified
-versions of such functions.
+versions of such functions.  Built in CommonJS(Node) libraries which are structured to use callbacks (e.g. `fs`), can make use of the the [`util.promisify()`](https://nodejs.org/api/util.html#util_util_promisify_original) functionality added in NodeJS 8.0.0
 
 Regarding Promises and Promise Chains, they should be strung together to avoid 'stacked' promises. Take for example,
 the following Promise code:
