@@ -79,7 +79,9 @@ let totalAge = animals.reduce((sum, animal) => { return sum + animal.age; }, 0);
 Effort should be made to use Promises and Promise chaining when possible instead of callbacks.  Further, when dealing
 with modules(libraries) which require connectivity of some form, but do not provide Promises, then the
 [Bluebird](https://www.npmjs.com/package/bluebird) `.promisify()` functionality should be used to create Promisified
-versions of such functions.  Built-in CommonJS(Node) libraries which are structured to use callbacks (e.g. `fs`), can make use of the [`util.promisify()`](https://nodejs.org/api/util.html#util_util_promisify_original) functionality added in NodeJS 8.0.0
+versions of such functions.  Built-in CommonJS(Node) libraries which are structured to use callbacks (e.g. `fs`), can
+make use of the [`util.promisify()`](https://nodejs.org/api/util.html#util_util_promisify_original) functionality added
+in NodeJS 8.0.0
 
 Regarding Promises and Promise Chains, they should be strung together to avoid 'stacked' promises. Take for example,
 the following Promise code:
@@ -128,7 +130,9 @@ cache.getAsync('Key')
 Take note how the latter code is shorter (284 vs 249 chars) and does not extend to the right with each nested level.
 
 ### ES6 `import` vs. `require`
-Effort should be made to use `import` and `require` in the appropriate circumstances to assist in the reduction of unneeded code.  For NodeJS, familiarity with the [`Modules`](https://nodejs.org/api/modules.html#modules_require_main) subsystem is assumed.
+Effort should be made to use `import` and `require` in the appropriate circumstances to assist in the reduction of
+unneeded code.  For NodeJS, familiarity with the [`Modules`](https://nodejs.org/api/modules.html#modules_require_main)
+subsystem is assumed.
 
 ***`import` / `export`***
   * was introduced in ES6 and in many cases must be transpiled, reducing it to a `require` statement in such instances.
@@ -144,8 +148,8 @@ Effort should be made to use `import` and `require` in the appropriate circumsta
   * does not reveal dependencies for tree-shaking
   * must export a specific class or bound export to be required.
 
-Use `import` in most circumstances where you are loading dependencies and use `export` in cases where the module is then
-paired with `import`.
+Use `import` in most circumstances where you are loading dependencies and use `export` in cases where the module is
+then paired with `import`.
 
 Use `require` in cases where you need to load the dependency dynamically or conditionally, and use `module.exports`
 where the module will be used with `require`.
@@ -153,7 +157,8 @@ where the module will be used with `require`.
 ## Structure and Formatting
 
 ### File Beginning
-The first line of the file should be a comment that contains the relative path to the project root and current filename.
+The first line of the file should be a comment that contains the relative path to the project root and current
+filename.
 
 ```js
 // ./index.js
