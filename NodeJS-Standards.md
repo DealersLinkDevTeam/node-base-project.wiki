@@ -58,8 +58,6 @@ nvm install 6.2
 nvm install 9
 ```
 
-***NOTE:*** You must run `npm i -g` for your global dependencies for each version of Node in
-
 ## Installing the most recent version of Node using `nvm`
 You can install the move recent version of Node using the following:
 ```shell
@@ -125,4 +123,3 @@ The following packages are recommended to be installed globally (e.g. `npm i -g 
  * snyk -- Package Deprecation and Security Warning Checking
  * pm2 -- Process Manager Daemon for Node applications
  * redis-commander -- Redis exploration/debugging Web Application
-
