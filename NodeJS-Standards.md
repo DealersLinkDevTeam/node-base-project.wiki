@@ -113,11 +113,16 @@ The following packages are recommended to be installed globally (e.g. `npm i -g 
  * npm
  * prettier
 
+## ExpressJS Specific Global Packages
+ * express-generator
+
 ## React Specific Global Packages
  * create-react-app
  * create-react-class
 
-## Tooling
+## Tooling Specific Global Packages
  * nsp -- Package Deprecation and Security Warning Checking
  * snyk -- Package Deprecation and Security Warning Checking
  * pm2 -- Process Manager Daemon for Node applications
+ * redis-commander -- Redis exploration/debugging Web Application
+
