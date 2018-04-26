@@ -105,7 +105,7 @@ nvm current
 ```
 
 # Recommended Global Packages
-The following packages are recommended to be installed globally (e.g. `npm i -g [package]`) for consistent tooling across environments:
+The following packages are recommended to be installed globally (e.g. `npm i -g [package]`) for consistent tooling across environments. ***NOTE:*** You must run `npm i -g` for your global dependencies for each version of Node installed with `nvm` after it has been set active with `nvm use`.
  * eslint@4
  * gulp@3.9
  * gulp-cli
