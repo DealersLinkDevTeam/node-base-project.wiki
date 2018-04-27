@@ -1,4 +1,4 @@
-# Code Standards
+# Code Standards and Style Guide
 The following is an outline of the basic code standards as recommended by the ES6 Style Guide and supplemented by the
 AirBnB style guide in places where the ES6 style guide only makes recommendations for the purposes of consistent code.
 
@@ -6,7 +6,7 @@ In general, this code style guide exists to ensure the following:
   * Consistent style code regardless of the author
   * Ease of maintainability when reading through a codebase or calculating diffs
   * Enforcement of coding best practices for code structure and performance
-  * Ease of acquiring and onboarding new talent
+  * Ease of acquiring and on-boarding new talent
 
 The ES6 Style Guide and AirBnB Style Guides are used to ensure that code conforms to the leading industry standards
 which are used by the majority of Node developers within the Software industry.  These style and structure guidelines
@@ -14,7 +14,15 @@ are supported through the automated tooling of ESLint which has the ability to c
 this guide.  Please see the [ESLint Rules](https://github.com/DealersLinkDevTeam/node-base-project/wiki/ESLint-Rules)
 for additional details.
 
-***IMPORTANT NOTE:*** **When developing React or other client-side code, you must flip the line at the beginning of `.eslintrc.json` from `"browser": false,` to `"browser": true,`.**
+Consideration should be given for [language support](https://node.green/) in NodeJS, Browsers, and the environment where
+the code will run. For information on setting up your environment to run the appropriate version of NodeJS please
+see the [NodeJS Standards Guide](https://github.com/DealersLinkDevTeam/node-base-project/wiki/NodeJS-Standards)
+  * Most Node projects should run on NodeJS 9.X
+  * AWS Lambda only supports NodeJS 6.2 and should be used
+  * Most modern browsers support ES2015; however transpilation using Babel is recommended for backward compatibility with older browsers.
+  * NodeJS 10.x contains breaking changes and should not be used at this time.
+
+  ***IMPORTANT NOTE:*** **When developing React or other client-side code, you must flip the line at the beginning of `.eslintrc.json` from `"browser": false,` to `"browser": true,`.**
 
 ## Naming and Usage
   * Identifiers must be at least 2 characters in length, but no more than 40 characters in length.
