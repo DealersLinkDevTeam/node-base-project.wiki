@@ -14,7 +14,7 @@ are supported through the automated tooling of ESLint which has the ability to c
 this guide.  Please see the [ESLint Rules](https://github.com/DealersLinkDevTeam/node-base-project/wiki/ESLint-Rules)
 for additional details.
 
-***IMPORTANT NOTE: When developing React or other client-side code, you must flip the line at the beginning of `.eslintrc.json` from `"browser": false,` to `"browser": true,`.
+***IMPORTANT NOTE: When developing React or other client-side code, you must flip the line at the beginning of `.eslintrc.json` from `"browser": false,` to `"browser": true,`.***
 
 ## Naming and Usage
   * Identifiers must be at least 2 characters in length, but no more than 40 characters in length.
