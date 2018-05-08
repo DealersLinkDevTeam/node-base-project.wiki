@@ -1,23 +1,23 @@
 # Table of Contents
   1. [Code Standards Overview](#standards)
-      1. [Development Methodologies](#methodologies)
-          1. [Functional Programming](#functional)
-          2. [Promises](#promises)
-          3. [ES6 `import` vs. `require`](#importrequire)
-      2. [Naming and Usage](#naming)
-      3. [Structure and Formatting](#structure)
-          1. [File Beginning](#filestart)
-          2. [Comment Blocks](#commentblocks)
-          3. [Internal Code Documentation](#jsdocs)
-          4. [Indentation](#indentation)
-          5. [Spacing](#spacing)
-          6. [New Lines](#newlines)
-          7. [Variables and Variable Scoping](#vars)
-          8. [Best Practices](#bestpractice)
-          9. [Poor Structure and Syntax](#poorsyntax)
-          10. [Confusing Syntax](#confusingsyntax)
-          11. [JSX Specific Standards](#jsx)
-          12. [Depreactions](#deprecations)
+  2. [Development Methodologies](#methodologies)
+      1. [Functional Programming](#functional)
+      2. [Promises](#promises)
+      3. [ES6 `import` vs. `require`](#importrequire)
+  3. [Naming and Usage](#naming)
+  4. [Structure and Formatting](#structure)
+      1. [File Beginning](#filestart)
+      2. [Comment Blocks](#commentblocks)
+      3. [Internal Code Documentation](#jsdocs)
+      4. [Indentation](#indentation)
+      5. [Spacing](#spacing)
+      6. [New Lines](#newlines)
+      7. [Variables and Variable Scoping](#vars)
+      8. [Best Practices](#bestpractice)
+      9. [Poor Structure and Syntax](#poorsyntax)
+      10. [Confusing Syntax](#confusingsyntax)
+      11. [JSX Specific Standards](#jsx)
+      12. [Deprecations](#deprecations)
 
 <a name="standards"></a>
 # Code Standards and Style Guide Overview
@@ -47,10 +47,10 @@ see the [NodeJS Standards Guide](https://github.com/DealersLinkDevTeam/node-base
   ***IMPORTANT NOTE:*** **When developing React or other client-side code, you must flip the line at the beginning of `.eslintrc.json` from `"browser": false,` to `"browser": true,`.**
 
 <a name="methodologies"></a>
-## Development Methodologies
+# Development Methodologies
 
 <a name="functional"></a>
-### Functional Programming
+## Functional Programming
 Effort should be made to make use of JavaScripts (ES6) [Functional Programming Methodologies](https://www.youtube.com/watch?v=BMUiFMZr7vk&list=PL0zVEGEvSaeEd9hlmCXrk5yUyqUag-n84)
 and high-level functions.
 
@@ -85,7 +85,7 @@ let totalAge = animals.reduce((sum, animal) => { return sum + animal.age; }, 0);
 ```
 
 <a name="promises"></a>
-### Promises, Promise Chaining, and Callback functions
+## Promises, Promise Chaining, and Callback functions
 Effort should be made to use Promises and Promise chaining when possible instead of callbacks.  Further, when dealing
 with modules(libraries) which require connectivity of some form, but do not provide Promises, then the
 [Bluebird](https://www.npmjs.com/package/bluebird) `.promisify()` functionality should be used to create Promisified
@@ -140,7 +140,7 @@ cache.getAsync('Key')
 Take note how the latter code is shorter (284 vs 249 chars) and does not extend to the right with each nested level.
 
 <a name="importrequire"></a>
-### ES6 `import` vs. `require`
+## ES6 `import` vs. `require`
 Effort should be made to use `import` and `require` in the appropriate circumstances to assist in the reduction of
 unneeded code.  For NodeJS, familiarity with the [`Modules`](https://nodejs.org/api/modules.html#modules_require_main)
 subsystem is assumed.
@@ -166,7 +166,7 @@ Use `require` in cases where you need to load the dependency dynamically or cond
 where the module will be used with `require`.
 
 <a name="naming"></a>
-## Naming and Usage
+# Naming and Usage
   * Identifiers must be at least 2 characters in length, but no more than 40 characters in length.
   * Identifiers must be camelcase, but may contain a beginning or trailing underscore.
   * Identifiers should be descriptive for what the value represents
@@ -192,10 +192,10 @@ where the module will be used with `require`.
 ```
 
 <a name="structure"></a>
-## Structure and Formatting
+# Structure and Formatting
 
 <a name="filestart"></a>
-### File Beginning
+## File Beginning
 The first line of the file should be a comment that contains the relative path to the project root and current
 filename.
 
@@ -208,7 +208,7 @@ filename.
 ```
 
 <a name="commentblocks"></a>
-### Comment Blocks
+## Comment Blocks
 Large comments should use the JSDocs comment format when providing information.
 ```js
 
@@ -219,7 +219,7 @@ Large comments should use the JSDocs comment format when providing information.
 ```
 
 <a name="jsdocs"></a>
-### Internal Code Documentation
+## Internal Code Documentation
 [JSDoc](http://usejsdoc.org/) style comments should appear before `class` and `function` declarations when automatic
 documentation is desireable.
 
@@ -237,7 +237,7 @@ class Widget {
 ```
 
 <a name="indentation"></a>
-### Indentation
+## Indentation
 Indentation should be performed using 2 spaces. The body `case` blocks should be indented an additional level, even if
 no block indicators are present. Space indentation looks identical within all editors and makes for better readability
 across platforms and editors.
@@ -260,7 +260,7 @@ function doSomething() {
 ```
 
 <a name="spacing"></a>
-### Spacing
+## Spacing
   * Tabs are not allowed in the code outside of string literals
   * Tabs and spaces should not be mixed
   * Irregular whitespace characters (e.g. non-breaking space, mathematical short-space, etc.) are not allowed in code outside of string literals and comments.
@@ -444,7 +444,7 @@ function doSomething() {
 ```
 
 <a name="newlines"></a>
-### New Lines
+## New Lines
   * Files must end with a single newline
   * Files may begin with a single newline
   * No more than two consecutive newlines anywhere in the file
@@ -644,7 +644,7 @@ try {
 ```
 
 <a name="vars"></a>
-### Variables and Variable Scoping
+## Variables and Variable Scoping
   * Variables should be scoped to the current block using `let` or `const`. `var` should not be used.
   * Variables should not shadowed by using identical names within a lower scope.
   * No redeclaration of Classes or restricted names.
@@ -698,7 +698,7 @@ try {
 ```
 
 <a name="bestpractice"></a>
-### Best Practices
+## Best Practices
 The following section contains best coding practices and design patterns.
 
   * Comments with `TODO`, `FIXME`, `NOTE` should be removed before pushing to production
@@ -727,7 +727,7 @@ The following section contains best coding practices and design patterns.
   * Require description when using `Symbol`
 
 <a name="poorsyntax"></a>
-### Poor Structure and Syntax
+## Poor Structure and Syntax
   * No extra semicolons -- `a++;;`
   * No labels -- `gotoLabel:`
   * No expressions which do no alter execution state -- `0; {0}`
@@ -773,7 +773,7 @@ The following section contains best coding practices and design patterns.
   * No path concatenation with `__dirname` or `__filename` -- `let fullPath = __dirname + '/foo.js';` -- use `path.join(__dirname, ...);` instead
 
 <a name="confusingsyntax"></a>
-### Confusing Syntax
+## Confusing Syntax
   * No confusing syntax, including:
       * `void` code lines -- this returns a true `undefined` which is no longer needed in ES6. The behavior is nuanced and may confuse a developer who is not familiar with its quirks.
       * absent parenthesis in `new <Class>` statements -- `new Person` -- It isn't entirely clear that the constructor is being called and isn't consistent.
@@ -800,7 +800,7 @@ The following section contains best coding practices and design patterns.
       * empty destructuring patterns -- `let {} = foo; let [] = bar`
 
 <a name="jsx"></a>
-### JSX Specific Standards
+## JSX Specific Standards
   * Spaces between JSX properties should be added using `{' '}`, so that they are not accidentally removed in cleanup tools or by the JSX parser. For example:
 ```
   {propa}{' '}{propb} // Good
@@ -808,7 +808,7 @@ The following section contains best coding practices and design patterns.
 ```
 
 <a name="deprecations"></a>
-### Deprecations
+## Deprecations
   * No `caller` or `callee` -- deprecated in ES5
   * No use of `__iterator__` -- was 3rd party library deprecated in favor of iterator functions in ES5/ES6
   * No use of `__proto__` -- removed in ES3.1
