@@ -129,10 +129,9 @@ All files                |    83.24 |    63.32 |    78.91 |    83.25 |          
 -------------------------|----------|----------|----------|----------|-------------------|
 ```
 
-## Process Manager -- PM2
-
 ## Code Standards Linting -- ESLint / Prettier
 
+## Process Manager -- PM2
 
 # Additional Tooling (Python Tools)
 
