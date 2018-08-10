@@ -1,0 +1,30 @@
+The NodeJS ecosystem relies on a large number of tools, which are also written in NodeJS, to facilitate many of the tasks associated with modern application development.  The benefits of some of these tasks are outside the scope of this documentation, but the roles that the tools play into those tasks will be touched upon here.
+
+## Project Management -- ![NPM](https://docs.npmjs.com/images/npm.svg)
+`npm` comes bundled with Node and is used to manage dependencies, process scripts, version number, and project links to repository and artifacts. The `npm` tool connects a node project to over 600,000 Open Source Node modules (dependencies) through npmjs.com -- The NPM Module Registry.   It manages much of this through the use of a `package.json` file which is located in the base folder of a project.
+
+```
+Usage: npm <command>
+
+where <command> is one of:
+    access, adduser, audit, bin, bugs, c, cache, ci, cit,
+    completion, config, create, ddp, dedupe, deprecate,
+    dist-tag, docs, doctor, edit, explore, get, help,
+    help-search, hook, i, init, install, install-test, it, link,
+    list, ln, login, logout, ls, outdated, owner, pack, ping,
+    prefix, profile, prune, publish, rb, rebuild, repo, restart,
+    root, run, run-script, s, se, search, set, shrinkwrap, star,
+    stars, start, stop, t, team, test, token, tst, un,
+    uninstall, unpublish, unstar, up, update, v, version, view,
+    whoami
+
+npm <command> -h     quick help on <command>
+npm -l           display full usage info
+npm help <term>  search for help on <term>
+npm help npm     involved overview
+
+Specify configs in the ini-formatted file:
+    ~/.npmrc
+or on the command line via: npm <command> --key value
+Config info can be viewed via: npm help config
+```
