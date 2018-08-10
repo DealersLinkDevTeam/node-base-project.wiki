@@ -29,3 +29,5 @@ Specify configs in the ini-formatted file:
 or on the command line via: npm <command> --key value
 Config info can be viewed via: npm help config
 ```
+
+The `package.json` file maintains all the information that is needed for the project and its dependencies. The `package-lock.json` file maintains an exact dependency tree so that running `npm install` on a new system will install identical versions of all dependencies as listed in the `package-lock.json` file.  This helps ensure that the project will work from environment to environment.
