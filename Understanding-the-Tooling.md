@@ -105,6 +105,30 @@ If any test fails, then `mocha` returns a non-zero error code which can be captu
 
 ## Code Coverage -- Istanbul / NYC
 
+Istanbul (command line tool `nyc`) places file watchers and listeners in every function and line of code that is touched as another tool runs.  Typically, this is run with Mocha, but it is compatible with other test runners.  The purpose of this wrapping tool is to watch code execution and how files are touched during execution.  This allows reports on the level of test coverage to be generated.  
+
+Execution of Istanbul is typically done as `nyc mocha --exit`
+
+Typical output from Istanbul looks as follows:
+```
+-------------------------|----------|----------|----------|----------|-------------------|
+File                     |  % Stmts | % Branch |  % Funcs |  % Lines | Uncovered Line #s |
+-------------------------|----------|----------|----------|----------|-------------------|
+All files                |    83.24 |    63.32 |    78.91 |    83.25 |                   |
+ app                     |    94.66 |       75 |     92.5 |    94.66 |                   |
+  server.js              |    94.66 |       75 |     92.5 |    94.66 |... 40,468,469,470 |
+ app/controllers         |     76.4 |    58.75 |    77.21 |    76.35 |                   |
+  admin.js               |    68.71 |    48.94 |    60.32 |    68.71 |... 85,486,490,491 |
+  auth.js                |    81.13 |    68.18 |    85.71 |    81.13 |... ,87,88,112,119 |
+  customer.js            |    70.33 |    57.14 |    80.49 |    70.33 |... 99,323,324,331 |
+.
+.
+.
+ config                  |      100 |      100 |      100 |      100 |                   |
+  config.js              |      100 |      100 |      100 |      100 |                   |
+-------------------------|----------|----------|----------|----------|-------------------|
+```
+
 ## Process Manager -- PM2
 
 ## Code Standards Linting -- ESLint / Prettier
