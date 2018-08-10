@@ -2,7 +2,7 @@ The NodeJS ecosystem relies on a large number of tools, most of which are also w
 
 # Development Lifecycle Tools
 
-## Package/Project Management -- NPM
+## Package/Project Management `npm`
 <img src="https://docs.npmjs.com/images/npm.svg" width="50" /> stands for '**Node Package Manager**' and comes bundled with Node and is used to manage dependencies, process scripts, version number, and project links to repository and artifacts. The `npm` tool connects a node project to over 600,000 Open Source Node modules (dependencies) through npmjs.com -- The NPM Module Registry.   It manages much of this through the use of a `package.json` and `package-lock.json` files located in the base folder of a project.
 
 The command line help for the `npm` tool is as follows:
@@ -36,7 +36,7 @@ The `package.json` file maintains all the information that is needed for the pro
 
 Installed dependencies are placed in the `node_modules` folder within the base folder of the project.  It is a common practice to exclude this folder in the `.gitignore`, so that it is not pushed to the repo because NodeJS is supposed to be platform agnostic and some dependencies have native hooks that are installed when `npm install` is run on a specific platform.  Additionally, the `node_modules` can often have thousands of files due to sub-dependencies and this can bloat a repository and make it very slow to update or clone.
 
-## Task Runner -- Gulp
+## Task Runner `gulp`
 A task runner allows for repetitive tasks, that also need some level of programmability, to be performed in a 
 consistent and automated way. `gulp` is a task runner tool, written in NodeJS, that help facilitate this function. Similar to a `make` and `MAKEFILE`s common on *nix operating systems, Gulp helps automate common tasks, such as build and cleanup.  Gulp makes use of a `gulpfile.js` which is located in the base folder of a project.  
 
@@ -63,7 +63,7 @@ gulp.task('default', ['test']);
 
 Gulp allows tasks to be strung together (lint, test, build, etc.) with a common failure point (error code), which is necessary for the proper automation of Continuous Integration.
 
-## Test Runner -- Mocha
+## Test Runner `mocha`
 A test runner provides an automated and programmatic way to run Unit and Integration tests. `mocha` facilitates this by looking for the `test/index.js` file from the base project folder, or by specifying a file or wildcard pattern and running them individually.  Mocha test scripts are often paired with `chai` a NodeJS assertion library that makes writing test simpler for Mocha.
 
 An example of a typical test script appears as follows:
@@ -105,7 +105,7 @@ And the output of this test would be as follows:
 
 If any test fails, then `mocha` returns a non-zero error code which can be captured.
 
-## Code Coverage -- Istanbul / NYC
+## Code Coverage `istanbul`/`nyc`
 
 Istanbul (command line tool `nyc`) places file watchers and listeners in every function and line of code that is touched as another tool runs.  Typically, this is run with Mocha, but it is compatible with other test runners.  The purpose of this wrapping tool is to watch code execution and how files are touched during execution.  This allows reports on the level of test coverage to be generated.  
 
@@ -131,7 +131,7 @@ All files                |    83.24 |    63.32 |    78.91 |    83.25 |          
 -------------------------|----------|----------|----------|----------|-------------------|
 ```
 
-## Code Standards & Linting -- ESLint / Prettier
+## Code Standards & Linting `eslint`
 
 # Front-End Development Tools
 
