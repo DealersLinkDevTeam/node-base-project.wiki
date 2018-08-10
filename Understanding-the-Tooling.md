@@ -129,20 +129,23 @@ All files                |    83.24 |    63.32 |    78.91 |    83.25 |          
 -------------------------|----------|----------|----------|----------|-------------------|
 ```
 
-## Code Standards Linting -- ESLint / Prettier
+## Code Standards & Linting -- ESLint / Prettier
+
 
 ## Process Manager -- PM2
 
-# Additional Tooling (Python Tools)
+# Additional Tooling 
 
-## AWS Management -- AWS CLI 
+## Python Tools
 
-## AWS Serverless Application Module(SAM) CLI
+### AWS CLI 
 
-# Additional Tooling (External Tools)
+### AWS Serverless Application Module(SAM) CLI
 
-## Travis CI
+## External Tools
 
-## AWS Code Pipeline
+### Travis CI
 
-## AWS Code Deploy
+### AWS Code Pipeline
+
+### AWS Code Deploy
