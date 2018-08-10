@@ -59,7 +59,7 @@ gulp.task('test', () => {
 gulp.task('default', ['test']);
 ```
 
-Gulp allows tasks to be strung together (lint, test, build, etc.) with a common failure point (error code), and this is extremely useful for the automation of Continuous Integration.
+Gulp allows tasks to be strung together (lint, test, build, etc.) with a common failure point (error code), which is necessary for the proper automation of Continuous Integration.
 
 ## Test Runner -- Mocha
 
