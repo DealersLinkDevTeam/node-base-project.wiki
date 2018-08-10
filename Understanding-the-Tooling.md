@@ -42,8 +42,19 @@ Installed dependencies are placed in the `node_modules` folder within the base f
 
 ## Process Manager -- PM2
 
+## Code Standards Linting -- ESLint / Prettier
+
+
 # Additional Tooling (Python Tools)
 
 ## AWS Management -- AWS CLI 
 
 ## AWS Serverless Application Module(SAM) CLI
+
+# Additional Tooling (External Tools)
+
+## Travis CI
+
+## AWS Code Pipeline
+
+## AWS Code Deploy
