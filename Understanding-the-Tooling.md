@@ -33,3 +33,13 @@ Config info can be viewed via: npm help config
 The `package.json` file maintains all the information that is needed for the project and its dependencies. The `package-lock.json` file maintains an exact dependency tree so that running `npm install` on a new system will install identical versions of all dependencies as listed in the `package-lock.json` file.  This helps ensure that the project will work from environment to environment.
 
 Installed dependencies are placed in the `node_modules` folder within the base folder of the project.  It is a common practice to exclude this folder in the `.gitignore`, so that it is not pushed to the repo because NodeJS is supposed to be platform agnostic and some dependencies have native hooks that are installed when `npm install` is run on a specific platform.  Additionally, the `node_modules` can often have thousands of files due to sub-dependencies and this can bloat a repository and make it very slow to update or clone.
+
+## Task Runner -- Gulp
+
+## Test Runner -- Mocha
+
+## Code Coverage -- Istanbul / NYC
+
+## Process Manager -- PM2
+
+## AWS Management -- AWS CLI <img src="https://a0.awsstatic.com/main/images/logos/aws_smile-header-desktop-en-white_59x35.png" />
