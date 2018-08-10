@@ -132,24 +132,58 @@ All files                |    83.24 |    63.32 |    78.91 |    83.25 |          
 ```
 
 ## Code Standards & Linting `eslint`
+Code Standards and Linting tools help ensure that all code conforms to a specific standard. `eslint` is a tool that looks at a `.eslintrc.json` file (which defines the rules for JavaScript code) in the base folder of a project and then analyzes all code within a project to check for its conformity to those rules.
+
+`eslint` can be run from the command line, but it is typically installed as a task within the `gulpfile.js` and script rules in `package.json`
+
+The output of `eslint` looks similar to the following:
+```
+~/repos/dealerslink-project/index.js
+    4:7   error    'baseConfig' is assigned a value but never used    no-unused-vars
+    5:7   error    'pkg' is assigned a value but never used           no-unused-vars
+  109:5   warning  'record' is never reassigned. Use 'const' instead  prefer-const
+  114:5   warning  'sns' is never reassigned. Use 'const' instead     prefer-const
+  131:36  warning  Don't make functions within a loop                 no-loop-func
+  131:37  error    Identifier name 'v' is too short (< 2)             id-length
+  136:37  warning  Don't make functions within a loop                 no-loop-func
+  136:38  error    Identifier name 'v' is too short (< 2)             id-length
+  169:23  error    'chunk' is defined but never used                  no-unused-vars
+  174:22  error    Identifier name 'e' is too short (< 2)             id-length
+
+✖ 10 problems (6 errors, 4 warnings)
+
+Message:
+    Failed with 6 errors
+```
+
+## Git Lifecycle Hooks ('husky')
+Husky is an extension for `npm` that adds script hooks in the `package.json` for specific Git lifecycle events. The section of the `package.json` file relating to Husky and Git hooks looks as follows:
+```
+  "husky": {
+    "hooks": {
+      "pre-commit": "npm run build",
+      "pre-push": "npm run build"
+    }
+  },
+```
 
 # Front-End Development Tools
 
-## Bundling and Minification -- Webpack
+## Bundling and Minification `webpack`
 
-## Modern Stylesheets -- SASS
+## Modern Stylesheets `sass`
 
 # Back-end Tools
 
-## Process Manager -- PM2
+## Process Manager `pm2`
 
 # Additional Tooling 
 
 ## Python Tools
 
-### AWS CLI 
+### AWS CLI `aws`
 
-### AWS Serverless Application Module(SAM) CLI
+### AWS Serverless Application Module(SAM) CLI `sam`
 
 ## External Tools
 
