@@ -1,5 +1,7 @@
 The NodeJS ecosystem relies on a large number of tools, most of which are also written in NodeJS, to facilitate many of the tasks associated with modern application development.  The benefits of some of these tasks are outside the scope of this documentation, but the roles that the tools play into those tasks will be touched upon here.  Additionally, there are many external tools which are helpful in the maintenance, continuous integration (CI), and deployment of projects which are used in many of the projects associated with this organization.
 
+# Development Lifecycle Tools
+
 ## Package/Project Management -- NPM
 <img src="https://docs.npmjs.com/images/npm.svg" width="50" /> stands for '**Node Package Manager**' and comes bundled with Node and is used to manage dependencies, process scripts, version number, and project links to repository and artifacts. The `npm` tool connects a node project to over 600,000 Open Source Node modules (dependencies) through npmjs.com -- The NPM Module Registry.   It manages much of this through the use of a `package.json` and `package-lock.json` files located in the base folder of a project.
 
@@ -131,8 +133,14 @@ All files                |    83.24 |    63.32 |    78.91 |    83.25 |          
 
 ## Code Standards & Linting -- ESLint / Prettier
 
+# Front-End Development Tools
 
-## Process Manager -- PM2
+## Bundling and Minification -- Webpack
+
+## Modern Stylesheets -- SASS
+
+# Back-end Tools
+
 
 # Additional Tooling 
 
