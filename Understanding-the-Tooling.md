@@ -1,4 +1,4 @@
-The NodeJS ecosystem relies on a large number of tools, most of which are also written in NodeJS, to facilitate many of the tasks associated with modern application development.  The benefits of some of these tasks are outside the scope of this documentation, but the roles that the tools play into those tasks will be touched upon here.  Additionally, there are many external tools which are helpful in the maintenance, continuous integration (CI), and deployment of projects which are used in many of the projects associated with this organization.
+The NodeJS ecosystem relies heavily on tools, most of which are also written in NodeJS, to facilitate many of the tasks associated with modern application development.  The benefits of some of these tasks are outside the scope of this documentation, but the roles that the tools play into those tasks will be touched upon here.  Additionally, there are many external tools which are helpful in the maintenance, continuous integration (CI), and deployment of projects which are used in many of the projects associated with this organization.
 
 # Development Lifecycle Tools
 
