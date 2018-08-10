@@ -171,9 +171,11 @@ These hooks are automatically run whenever git triggers the associated lifecycle
 
 # Front-End Development Tools
 
-## Bundling and Minification `webpack`
+## Bundling, Minification, and Code Splitting `webpack`
+`webpack` is a tool written in NodeJS which handles the gathering of all code resources for a project that is client-facing, and condensing them all into a single file (or into deliberately split multiple bundles which can be loaded dynamically as needed for additional optimization). It is also used for uglifying/minifying the code so that it is smaller and non-human readable.  These techniques are used to decrease the size of files that are loaded on the front-end to ensure a responsive user experience.
 
 ## Modern Stylesheets `sass`
+`sass` is a tool which facilitates the transpiling of `.scss` files down to `.css` files.  Sass/Scss is a superset of CSS which provides better code readability and maintenance of stylesheets for web applications.
 
 # Back-end Tools
 
