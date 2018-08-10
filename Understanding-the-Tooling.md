@@ -167,6 +167,8 @@ Husky is an extension for `npm` that adds script hooks in the `package.json` for
   },
 ```
 
+These hooks are automatically run whenever git triggers the associated lifecycle events. In the case of the example above, prior to a commit or push, the command `npm run build` is invoked. If the command results in an error, then the associated event is cancelled.   In this way, code which doesn't pass test or linting will not be pushed or committed, ensuring better code quality.
+
 # Front-End Development Tools
 
 ## Bundling and Minification `webpack`
