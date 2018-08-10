@@ -101,6 +101,7 @@ And the output of this test would be as follows:
     x Test 2 
 ```
 
+If any test fails, then `mocha` returns a non-zero error code which can be captured.
 
 ## Code Coverage -- Istanbul / NYC
 
