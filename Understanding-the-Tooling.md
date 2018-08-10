@@ -35,6 +35,30 @@ The `package.json` file maintains all the information that is needed for the pro
 Installed dependencies are placed in the `node_modules` folder within the base folder of the project.  It is a common practice to exclude this folder in the `.gitignore`, so that it is not pushed to the repo because NodeJS is supposed to be platform agnostic and some dependencies have native hooks that are installed when `npm install` is run on a specific platform.  Additionally, the `node_modules` can often have thousands of files due to sub-dependencies and this can bloat a repository and make it very slow to update or clone.
 
 ## Task Runner -- Gulp
+A task runner allows for repetitive tasks, that also need some level of programmability, to be performed in a 
+consistent and automated way. `gulp` is a task runner tool, written in NodeJS, that help facilitate this function. Similar to a `make` and `MAKEFILE`s common on *nix operating systems, Gulp helps automate common tasks, such as build and cleanup.  Gulp makes use of a `gulpfile.js` which is located in the base folder of a project.  
+
+The `gulp` CLI is usually installed globally through the use of the command `npm i -g gulp-cli gulp`.
+
+`gulp` can be invoked on the command line by simply invoking `gulp`.  This will typically execute the `default` task outlined in the `gulpfile.js`.  Other tasks can be invoked directly by calling the CLI with the task name directly -- `gulp othertasks`.
+
+An example `gulpfile.js` looks something line this -- 
+```js
+const gulp = require('gulp');
+const mocha = require('gulp-mocha');
+
+gulp.task('test', () => {
+  return gulp.src('test.js', { read: false })
+    .pipe(mocha({ exit: true }))
+    .pipe(exit())
+    .once('error', () => {
+      process.exit(1);
+    });
+});
+
+gulp.task('default', ['test']);
+```
+
 
 ## Test Runner -- Mocha
 
