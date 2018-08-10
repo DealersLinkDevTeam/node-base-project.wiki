@@ -62,6 +62,45 @@ gulp.task('default', ['test']);
 Gulp allows tasks to be strung together (lint, test, build, etc.) with a common failure point (error code), which is necessary for the proper automation of Continuous Integration.
 
 ## Test Runner -- Mocha
+A test runner provides an automated and programmatic way to run Unit and Integration tests. `mocha` facilitates this by looking for the `test/index.js` file from the base project folder, or by specifying a file or wildcard pattern and running them individually.  Mocha test scripts are often paired with `chai` a NodeJS assertion library that makes writing test simpler for Mocha.
+
+An example of a typical test script appears as follows:
+```js
+const chai = require('chai');
+const expect = chai.expect;
+
+// Describes a suite of tests (these can be nested)
+describe('Common Tests', () => {
+  before(() => {
+  });
+
+  beforeEach(() => {
+  });
+
+  after(() => {
+  });
+
+  afterEach(() => {
+  });
+
+  // Describes an Individual Test (IT)
+  it('Test 1', () => {
+    expect(1).to.be.equal(1);
+  });
+
+  it('Test 2', () => {
+    expect(2).to.be.a('string');
+  });
+});
+```
+
+And the output of this test would be as follows:
+```
+  Common Tests
+    ✓ Test 1
+    x Test 2 
+```
+
 
 ## Code Coverage -- Istanbul / NYC
 
