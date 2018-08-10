@@ -1,7 +1,7 @@
 The NodeJS ecosystem relies on a large number of tools, which are also written in NodeJS, to facilitate many of the tasks associated with modern application development.  The benefits of some of these tasks are outside the scope of this documentation, but the roles that the tools play into those tasks will be touched upon here.
 
 ## Package/Project Management -- NPM
-<img src="https://docs.npmjs.com/images/npm.svg" width="50" /> stands for 'Node Package Manager' and comes bundled with Node and is used to manage dependencies, process scripts, version number, and project links to repository and artifacts. The `npm` tool connects a node project to over 600,000 Open Source Node modules (dependencies) through npmjs.com -- The NPM Module Registry.   It manages much of this through the use of a `package.json` and `package-lock.json` files located in the base folder of a project.
+<img src="https://docs.npmjs.com/images/npm.svg" width="50" /> stands for '**Node Package Manager**' and comes bundled with Node and is used to manage dependencies, process scripts, version number, and project links to repository and artifacts. The `npm` tool connects a node project to over 600,000 Open Source Node modules (dependencies) through npmjs.com -- The NPM Module Registry.   It manages much of this through the use of a `package.json` and `package-lock.json` files located in the base folder of a project.
 
 The command line help for the `npm` tool is as follows:
 ```
@@ -42,4 +42,8 @@ Installed dependencies are placed in the `node_modules` folder within the base f
 
 ## Process Manager -- PM2
 
-## AWS Management -- AWS CLI <img src="https://a0.awsstatic.com/main/images/logos/aws_smile-header-desktop-en-white_59x35.png" />
+# Additional Tooling (Python Tools)
+
+## AWS Management -- AWS CLI 
+
+## AWS Serverless Application Module(SAM) CLI
