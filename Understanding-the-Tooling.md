@@ -169,6 +169,22 @@ Husky is an extension for `npm` that adds script hooks in the `package.json` for
 
 These hooks are automatically run whenever git triggers the associated lifecycle events. In the case of the example above, prior to a commit or push, the command `npm run build` is invoked. If the command results in an error, then the associated event is cancelled.   In this way, code which doesn't pass test or linting will not be pushed or committed, ensuring better code quality.
 
+## Code Documentation `jsdoc`
+In cases where automated code documentation generation is required, then JSDocs3 `jsdoc` is used to process files within a project and generate code documentation.  JSDocs3 processes specially formatted comments within source files in context with the code to create the desired docs.  The following code is an example of possible code with documentation:
+```js
+/**
+ * @class AdminController
+ * @classdesc AdminController Class
+ * @param {!Object} params - The object containing all Controller parameters.
+ * @example
+ * const adminController = new AdminController(params)
+ */
+class AdminController {
+  constructor(params) {
+  }
+}
+```
+
 # Front-End Development Tools
 
 ## Bundling, Minification, and Code Splitting `webpack`
