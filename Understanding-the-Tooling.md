@@ -208,7 +208,7 @@ The AWS SAM CLI is used for local testing of API Gateway and Lambda applications
 ## Local Tools
 
 ## Docker
-Docker is a virtual instance container system that allows for virtual instances of different system to be run locally.  This is useful for building an application for specific native dependencies which may not match the system being used for development.  It is also useful for testing an application for the environment it will run in.
+Docker is a virtual instance container system that allows for virtual instances of different operating system to be run locally on-demend.  This is useful for building an application for specific native dependencies which may not match the system being used for development.  It is also useful for testing an application for the environment it will run in.
 
 ## External Tools
 
