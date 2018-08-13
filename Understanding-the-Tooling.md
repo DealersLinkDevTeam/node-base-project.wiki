@@ -197,15 +197,28 @@ These hooks are automatically run whenever git triggers the associated lifecycle
 # Additional Tooling 
 
 ## Python Tools
+Python tooling requires Python and `pip` to be installed so that they can be installed.
 
 ### AWS CLI `aws`
+The AWS CLI (`aws`) is used for handling provisioning of AWS resources from the command line. It is necessary to automate many AWS provisioning and deployment processes.  It is also used for packaging deployment bundles for some AWS services.  It is a necessary tool for any CloudFormation packaging and deployments. 
 
 ### AWS Serverless Application Module(SAM) CLI `sam`
+The AWS SAM CLI is used for local testing of API Gateway and Lambda applications. It requires that `Docker` is installed on the system so that a local instance of Lambda or API Gateway can be run.
+
+## Local Tools
+
+## Docker
+Docker is a virtual instance container system that allows for virtual instances of different system to be run locally.  This is useful for building an application for specific native dependencies which may not match the system being used for development.  It is also useful for testing an application for the environment it will run in.
 
 ## External Tools
 
 ### Travis CI
+Travis CI (Continuous Integration) is a Cloud-based Container Instance Build and Deployment system.  Travis can listen for changes on a GitHub repository and then launch a build based on information in the `.travis.yml` definition file which is located in the base folder of the project.  The `.travis.yml` file defines the build container environment, any services that should be running, the steps to take for the build, and any after steps that should occur after the build -- such as deployment.  Travis also allows for the encryption of variable data that will be available in the build environment, such as credentials, which can be then bundles as a part of the build step.  In this way it is possible to keep all protected deployment information stored in the project in an encrypted form.
 
 ### AWS Code Pipeline
+AWS Code Pipeline connects changes made in GitHub and S3 buckets to other application and deployment steps, such as Code Deploy. 
 
 ### AWS Code Deploy
+AWS Code Deploy allows for automated deployment of bundled application data to AWS resources. Typically, this is used to automate the deployment to EC2 resources.  Code Deploy looks for an `appspec.yml` file located in the root of the bundle, typically this is the base folder of the project, to dictate what happens next.  Code Deploy then interfaces with the CodeDeploy service which runs on an EC2 instance, delivers the bundle, and then runs through the lifecycle hooks detailed in the `appspec.yml`.  This is used so that Deployments can be made in a consistent and automated way.
+
+It is important that the AWS CodeDeploy Service is installed and running on the EC2 instance that will be using it. Additionally, the EC2 instance must have an IAM role attached to it with the `AWS CodeDeploy Service` permissions in order for the service to interface correctly.
