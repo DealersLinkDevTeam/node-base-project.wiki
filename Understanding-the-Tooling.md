@@ -184,10 +184,10 @@ These hooks are automatically run whenever git triggers the associated lifecycle
 
  * List application -- `pm2 list`
  * Start Application -- `pm2 start <file> -i <instance count> --name "<appname>" -- <application options>`
-     * <file> -- Is the `node <file>` that you want Node to run and to be daemonized
-     * <instance count> -- Typically this is `1`, but some applications may be run with more than one instance
-     * <appname> -- This is the name of the application inside of `pm2`
-     * <application options> -- After the trailing double-dash (`--`) all options on the command line are passed to the application handler. This is equivalent to `node <file> <application options>`.
+     * `<file>` -- Is the `node <file>` that you want Node to run and to be daemonized
+     * `<instance count>` -- Typically this is `1`, but some applications may be run with more than one instance
+     * `<appname>` -- This is the name of the application inside of `pm2`
+     * `<application options>` -- After the trailing double-dash (`--`) all options on the command line are passed to the application handler. This is equivalent to `node <file> <application options>`.
  * Restart Application -- `pm2 restart <appname>`
  * Stop Application -- `pm2 stop <appname>`
  * Monitor Application -- `pm2 monit`
