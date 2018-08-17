@@ -213,13 +213,19 @@ class AdminController {
 # Additional Tooling 
 
 ## Python Tools
-Python tooling requires Python and `pip` to be installed so that they can be installed.
+All Python tools require Python and `pip` to be installed so that the tooling can also be installed
 
 ### AWS CLI `aws`
 The AWS CLI (`aws`) is used for handling provisioning of AWS resources from the command line. It is necessary to automate many AWS provisioning and deployment processes.  It is also used for packaging deployment bundles for some AWS services.  It is a necessary tool for any CloudFormation packaging and deployments. 
 
 ### AWS Serverless Application Module(SAM) CLI `sam`
 The AWS SAM CLI is used for local testing of API Gateway and Lambda applications. It requires that `Docker` is installed on the system so that a local instance of Lambda or API Gateway can be run.
+
+## Ruby Tools
+All Ruby tools require Ruby and `gem` to be installed so that the tooling can also be installed
+
+### Travis-CI CLI `travis`
+The Travis-CI CLI tool is used to help setup the connection from the repository and Travis. It is also used to encrypt files which can be encrypted within the Travis build container when it runs, builds and deploys.  It is largely used for this encryption of variables and files so that sensitive resources required for deployment (such as SSH keys) can be safely encrypted and stored within the repository
 
 ## Local Tools
 
