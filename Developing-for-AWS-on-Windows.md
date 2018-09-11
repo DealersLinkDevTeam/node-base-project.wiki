@@ -1,4 +1,4 @@
-Building on Windows can only be done reliably with Windows 10 using the Linux Subsystem for Windows and Linux Distro that has been built to run within it.  Use the following instructions to install it.
+Building on Windows can only be done reliably with Windows 10 using the Linux Subsystem for Windows and Linux Distro that has been built to run within it.  Use the following instructions to set up your environment.
 
 1. Install [Linux Subsystem for Windows](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
 2. Follow the instructions in the guild to install a Linux distribution. I recommend Ubuntu, as the remaining instructions are provided using this.
