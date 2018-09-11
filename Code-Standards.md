@@ -39,10 +39,9 @@ for additional details.
 Consideration should be given for [language support](https://node.green/) in NodeJS, Browsers, and the environment where
 the code will run. For information on setting up your environment to run the appropriate version of NodeJS please
 see the [NodeJS Standards Guide](https://github.com/DealersLinkDevTeam/node-base-project/wiki/NodeJS-Standards)
-  * Most Node projects should run on NodeJS 9.X
-  * AWS Lambda only supports NodeJS 6.2 and should be used
+  * Most Node projects should run on NodeJS 10.X
+  * AWS Lambda only supports NodeJS 8.10 and should be used
   * Most modern browsers support ES2015; however transpilation using Babel is recommended for backward compatibility with older browsers.
-  * NodeJS 10.x contains breaking changes and should not be used at this time.
 
   ***IMPORTANT NOTE:*** **When developing React or other client-side code, you must flip the line at the beginning of `.eslintrc.json` from `"browser": false,` to `"browser": true,`.**
 
