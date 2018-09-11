@@ -3,7 +3,7 @@ Depending on the project, the correct version of NodeJS should be used for testi
 proper version of NodeJS is running in your environment, the following criteria should be observed.
 
   * Unless otherwise specified, projects should use the most recent 10.X build of NodeJS
-  * AWS Lambda Projects should use NodeJS 6.2
+  * AWS Lambda Projects should use NodeJS 8.10
 
 Previously Node 9 was used because Node 10 has some breaking changes, but 10 has stabilized and 9 has reached End of Life.
 
@@ -57,7 +57,7 @@ Once nvm is installed, you should install versions that you will use.
 
 For example:
 ```shell
-nvm install 6.2
+nvm install 8.10
 nvm install 10
 ```
 
