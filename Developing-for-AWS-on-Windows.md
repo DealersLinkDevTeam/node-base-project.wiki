@@ -10,3 +10,5 @@ Building on Windows can only be done reliably with Windows 10 using the Linux Su
 8. Use `gem` (comes with Ruby) to install the TravisCI command line tools -- `gem install travis`
 
 Once Node, Ruby, Python, Git, TravisCI, and the AWS tools are installed, you can complete any build steps as outlined in repos from the Linux Terminal.
+
+***NOTE:*** These instructions are for building to EC2 and Lambda environments from a Windows system. If you need to build a Node Application that has native dependency that will run **ON WINDOWS**, then those build steps should be taken from PowerShell or the Windows Command Line.
