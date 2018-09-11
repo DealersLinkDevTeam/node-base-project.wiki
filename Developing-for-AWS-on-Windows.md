@@ -16,4 +16,4 @@ Once Node, Ruby, Python, Git, TravisCI, and the AWS tools are installed, you can
 ***NOTE:*** These instructions are for building to EC2 and Lambda environments from a Windows system. If you need to build a Node Application that has native dependency that will run **ON WINDOWS**, then those build steps should be taken from PowerShell or the Windows Command Line.
 
 # Earlier Versions of Windows
-Development on earlier versions of Windows can be done with similar steps above, but using [CygWin](http://www.cygwin.com/) or [Babun](http://babun.github.io/)(Recommended)
+Development on earlier versions of Windows can be done with similar steps above, but using [Babun](http://babun.github.io/) (Recommended) or [CygWin](http://www.cygwin.com/)
