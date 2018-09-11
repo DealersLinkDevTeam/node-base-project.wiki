@@ -1,3 +1,5 @@
+# Windows 10
+
 Building on Windows can only be done reliably with Windows 10 using the Linux Subsystem for Windows and Linux Distro that has been built to run within it.  Use the following instructions to set up your environment.
 
 1. Install [Linux Subsystem for Windows](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
@@ -12,3 +14,6 @@ Building on Windows can only be done reliably with Windows 10 using the Linux Su
 Once Node, Ruby, Python, Git, TravisCI, and the AWS tools are installed, you can complete any build steps as outlined in repos from the Linux Terminal.
 
 ***NOTE:*** These instructions are for building to EC2 and Lambda environments from a Windows system. If you need to build a Node Application that has native dependency that will run **ON WINDOWS**, then those build steps should be taken from PowerShell or the Windows Command Line.
+
+# Earlier Versions of Windows
+Development on earlier versions of Windows can be done with similar steps above, but using [CygWin](http://www.cygwin.com/) or [Babun](http://babun.github.io/)(Recommended)
