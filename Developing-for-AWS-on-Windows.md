@@ -1,7 +1,7 @@
 Building on Windows can only be done reliably with Windows 10 using the Linux Subsystem for Windows and Linux Distro that has been built to run within it.  Use the following instructions to set up your environment.
 
 1. Install [Linux Subsystem for Windows](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
-2. Follow the instructions in the guild to install a Linux distribution. I recommend Ubuntu, as the remaining instructions are provided using this.
+2. Follow the instructions in the guild to install a Linux distribution. Any distribution can be used; however, I recommend Ubuntu as the remaining instructions are provided using this.
 3. Open the terminal for the freshly installed distribution, and install [`nvm`](https://www.liquidweb.com/kb/how-to-install-nvm-node-version-manager-for-node-js-on-ubuntu-12-04-lts/)
 4. Use `nvm` to install Node 10 -- `nvm install 10; nvm use 10` (this could be another version of Node as well depending on the environment you're building for -- Lambda will typically be developed using Node v8.10 or v6.10)
 5. Now, running NodeJS from the Linux terminal should be the Ubuntu specific version. You can check by running `node --version`
