@@ -165,6 +165,9 @@ then paired with `import`.
 Use `require` in cases where you need to load the dependency dynamically or conditionally, and use `module.exports`
 where the module will be used with `require`.
 
+## What is Tree-Shaking?
+Tree shaking is a term commonly used in the JavaScript context for dead-code elimination. It relies on the static structure of ES2015 module syntax, i.e. `import` and `export`. Tools, such as `webpack`, are able to do a tree search of all dependencies and remove unused modules, reducing the overall memory and disk usage of the distributed code.
+
 <a name="naming"></a>
 # Naming and Usage
   * Identifiers must be at least 2 characters in length, but no more than 40 characters in length.
