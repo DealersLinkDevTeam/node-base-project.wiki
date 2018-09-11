@@ -41,12 +41,7 @@ curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.11/install.sh | 
   3. Test the `nvm` command on the command line
 
 ## On Windows 10
-The native NodeJS installation for Windows is not recommended. Instead perform the following:
-  1. Install [Linux Subsystem for Windows](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
-  2. Install [Ubuntu for Windows](https://tutorials.ubuntu.com/tutorial/tutorial-ubuntu-on-windows#0) from the Windows Store (it's free).
-  3. Reboot as required
-  4. Open the Ubuntu Terminal Shell
-  5. Follow the steps from the Ubuntu installation above.
+The native NodeJS installation for Windows is not recommended. Instead perform the instructions provided in the [Windows Guide](https://github.com/DealersLinkDevTeam/node-base-project/wiki/Developing-for-AWS-on-Windows)
 
 ***Note:*** Running Node in Windows this way, from the Ubuntu Shell, will be consistent with how it will run in other environments, specifically AWS.
 
