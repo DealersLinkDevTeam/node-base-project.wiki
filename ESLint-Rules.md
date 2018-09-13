@@ -3645,18 +3645,23 @@ guides enforce the use of semicolons so that the intention of the code author is
 #### ASI example
 ASI will interpret the following code:
 ```js
-return
-{
-  name: "ESLint"
-};
+var globalCounter = { }
+
+(function () {
+    var n = 0
+    globalCounter.increment = function () {
+        return ++n
+    }
+})()
 ```
-As:
-```js
-return;
-{
-  name: "ESLint"
-}
-```
+In this example, a semicolon will not be inserted after the first line, causing a run-time error (because an empty object is called as if it’s a function).
+
+Although ASI allows for more freedom over your coding style, it can also make your code behave in an unexpected way, whether you use semicolons or not. Therefore, it is best to know when ASI takes place and when it does not, and have ESLint protect your code from these potentially unexpected cases. In short, as once described by Isaac Schlueter, a \n character always ends a statement (just like a semicolon) unless one of the following is true:
+
+1. The statement has an unclosed paren, array literal, or object literal or ends in some other way that is not a valid way to end a statement. (For instance, ending with . or ,.)
+2. The line is -- or ++ (in which case it will decrement/increment the next token.)
+3. It is a for(), while(), do, if(), or else, and there is no {
+4. The next line starts with [, (, +, *, /, -, ,, ., or some other binary operator that can only be found between two tokens in a single expression.
 
 #### 👎 Bad code
 ```js
