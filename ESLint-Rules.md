@@ -3643,7 +3643,6 @@ unexpected behavior in code, syntax errors, and difficulty in code readability a
 guides enforce the use of semicolons so that the intention of the code author is clear to later maintainers.
 
 #### ASI example
-ASI will interpret the following code:
 ```js
 var globalCounter = { }
 
@@ -3665,7 +3664,7 @@ In short, a `\n` character always ends a statement (just like a semicolon) unles
 3. It is a for(), while(), do, if(), or else, and there is no {
 4. The next line starts with [, (, +, *, /, -, ,, ., or some other binary operator that can only be found between two tokens in a single expression.
 
-Because the ASI rules can interfere with some code formatting (and minification), semicolons are enforced in this style guide.
+Because the ASI rules can interfere with some code formatting (and minification) and because ASI still requires the use of semicolons in some instances, semicolons are enforced in this style guide to ensure uniform and consistent use of semicolons throughout the codebase and to avoid the hangups that ASI introduces.
 
 #### 👎 Bad code
 ```js
