@@ -1,4 +1,4 @@
-# Mac OS
+# MacOS
 Building on MacOS can be done relatively easily with the use of the Terminal and a few extensions.  Use the following instructions to set up your environment.
 
 1. Install your Editor. See
