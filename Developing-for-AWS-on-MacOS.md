@@ -9,5 +9,6 @@ Building on MacOS can be done relatively easily with the use of the Terminal and
 6. Install Python and Git Flow --- `brew install python git-flow-avh` (MacOS comes with Ruby and Git)
 7. Use `pip` (comes with Python) to install the AWS command line tools -- `pip install --upgrade awscli aws-sam-cli`
 8. Use `gem` (comes with Ruby) to install the TravisCI command line tools -- `gem install travis`
+9. Follow the remaining instructions in [NodeJS Standards]() for setting up the Node environment.
 
 Once Node, Ruby, Python, Git, Git Flow, TravisCI, and the AWS tools are installed, you can complete any build steps as outlined in repos from the Terminal.
