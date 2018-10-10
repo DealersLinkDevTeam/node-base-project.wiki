@@ -9,6 +9,25 @@ Previously Node 9 was used because Node 10 has some breaking changes, but 10 has
 
 To ensure that the proper version of NodeJS is in use the `nvm` tool should be installed and used to maintain the version of Node in use.
 
+# Before you Start
+## Install your Editor
+It is recommended that you have selected and installed an editor to use for your NodeJS work. We recommend [Atom.io](https://atom.io) since it is written with Node and has support for most common development scenarios out-of-the-box. Additionally, Atom is hackable and allows additional features to be added to the editor through packages. There are a number of useful additional community packages we recommend installing when using Atom; these are:
+  * Sublime-Style-Column-Selection -- Provides the ability to create multi-line column selection within Atom.
+  * language-babel -- Transpiler for JSX (React)
+  * linter -- Provides the capability to lint code as it is being written to ensure that good code is created.
+  * linter-ui-default -- UI for linter
+  * pretty-json -- Provides a way to reformat JSON data into a human-readable form
+  * todo-show -- Provides a search interface to locate all TODO, FIXME, NOTE style comments
+  * whitespace -- Allows converting spaces and tabs between each other easily
+
+To add packages to Atom, go to `Settings > Install`.
+
+## Familiarize yourself with the *nix Terminal
+Many NodeJS projects are managed, run, and tested from within the Terminal window. Familiarity with basic [Linux file system commands](https://files.fosswire.com/2007/08/fwunixref.pdf) and the terminal itself are crucial for NodeJS development. 
+
+* On MacOS -- Find the app called `Terminal`
+* On Windows 10 -- Install Linux Subsystem for Windows outlined in the [Windows Guide](https://github.com/DealersLinkDevTeam/node-base-project/wiki/Developing-for-AWS-on-Windows)
+
 # Installing NVM
 
 ## On Mac
