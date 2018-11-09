@@ -10,22 +10,22 @@ Because the NodeJS and the NodeJS ecosystem (npmjs.org) provide a large number o
 # Common Libraries
 | Information | Docs | Notes |
 |-------------|------|-------|
-| ExpressJS | https://expressjs.com/en/4x/api.html | [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/expressjs/express) | 
-| ReactJS | https://reactjs.org/docs/getting-started.html | [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/facebook/react) |
-| Sequelize ORM | http://docs.sequelizejs.com/ | [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/sequelize/sequelize.git) |
-| Lodash | https://lodash.com/docs/4.17.11 | [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/lodash/lodash) |
-| Winston Logging | https://github.com/winstonjs/winston/blob/2.x/README.md | [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/winstonjs/winston/tree/2.x) |
+| ExpressJS | https://expressjs.com/en/4x/api.html [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/expressjs/express)[<img src="https://pbs.twimg.com/profile_images/765333670366355456/q5ACQ8i3_400x400.jpg" width=32 />]() | 
+| ReactJS | https://reactjs.org/docs/getting-started.html [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/facebook/react)[<img src="https://pbs.twimg.com/profile_images/765333670366355456/q5ACQ8i3_400x400.jpg" width=32 />]() |
+| Sequelize ORM | http://docs.sequelizejs.com/ [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/sequelize/sequelize.git)[<img src="https://pbs.twimg.com/profile_images/765333670366355456/q5ACQ8i3_400x400.jpg" width=32 />]() |
+| Lodash | https://lodash.com/docs/4.17.11 [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/lodash/lodash)[<img src="https://pbs.twimg.com/profile_images/765333670366355456/q5ACQ8i3_400x400.jpg" width=32 />]() |
+| Winston Logging | https://github.com/winstonjs/winston/blob/2.x/README.md [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/winstonjs/winston/tree/2.x)[<img src="https://pbs.twimg.com/profile_images/765333670366355456/q5ACQ8i3_400x400.jpg" width=32 />]() |
 
 # Common Node Tooling Docs
-| Information | Docs | Git | Notes |
-|-------------|------|-----|-------|
-| Gulp | https://gulpjs.com/ | [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/gulpjs/gulp) | Task Runner (Build) |
-| Mocha | https://mochajs.org/ | [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/mochajs/mocha) | Unit Test Runner |
-| ChaiJS | https://www.chaijs.com/ | [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/chaijs/chai) | Assertion Library for Unit Tests |
-| NYC/Instanbul | https://istanbul.js.org/ | [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/istanbuljs/nyc) | Code Coverage Reporter for Unit Tests |
-| WebPack | https://webpack.js.org/ | [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/webpack/webpack) | Client-side Code Bundling | 
-| Sass | https://sass-lang.com/ | [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/sass/sass) | Sass CSS language transpiler  |
-| Babel | https://babeljs.io/ | [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/babel/babel) | Code transpiling for browser compatibility | 
-| ESLint | https://eslint.org/ | [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/eslint/eslint) | JS Code Styling and Syntax validation |
-| JSDocs | http://usejsdoc.org/index.html | [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/jsdoc3/jsdoc) | Automatic Code Documentation Generation |
+| Information | Docs | Notes |
+|-------------|------|-------|
+| Gulp | https://gulpjs.com/ [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/gulpjs/gulp)[<img src="https://pbs.twimg.com/profile_images/765333670366355456/q5ACQ8i3_400x400.jpg" width=32 />]() | Task Runner (Build) |
+| Mocha | https://mochajs.org/ [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/mochajs/mocha)[<img src="https://pbs.twimg.com/profile_images/765333670366355456/q5ACQ8i3_400x400.jpg" width=32 />]() | Unit Test Runner |
+| ChaiJS | https://www.chaijs.com/ [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/chaijs/chai)[<img src="https://pbs.twimg.com/profile_images/765333670366355456/q5ACQ8i3_400x400.jpg" width=32 />]() | Assertion Library for Unit Tests |
+| NYC/Instanbul | https://istanbul.js.org/ [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/istanbuljs/nyc)[<img src="https://pbs.twimg.com/profile_images/765333670366355456/q5ACQ8i3_400x400.jpg" width=32 />]() | Code Coverage Reporter for Unit Tests |
+| WebPack | https://webpack.js.org/ [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/webpack/webpack)[<img src="https://pbs.twimg.com/profile_images/765333670366355456/q5ACQ8i3_400x400.jpg" width=32 />]() | Client-side Code Bundling | 
+| Sass | https://sass-lang.com/ [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/sass/sass)[<img src="https://pbs.twimg.com/profile_images/765333670366355456/q5ACQ8i3_400x400.jpg" width=32 />]() | Sass CSS language transpiler  |
+| Babel | https://babeljs.io/ [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/babel/babel)[<img src="https://pbs.twimg.com/profile_images/765333670366355456/q5ACQ8i3_400x400.jpg" width=32 />]() | Code transpiling for browser compatibility | 
+| ESLint | https://eslint.org/ [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/eslint/eslint)[<img src="https://pbs.twimg.com/profile_images/765333670366355456/q5ACQ8i3_400x400.jpg" width=32 />]() | JS Code Styling and Syntax validation |
+| JSDocs | http://usejsdoc.org/index.html [<img src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" width=32/>](https://github.com/jsdoc3/jsdoc)[<img src="https://pbs.twimg.com/profile_images/765333670366355456/q5ACQ8i3_400x400.jpg" width=32 />]() | Automatic Code Documentation Generation |
 
