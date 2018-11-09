@@ -1,6 +1,6 @@
 Because the NodeJS and the NodeJS ecosystem (npmjs.org) provide a large number of extended functionality, the documentation for said functionality can be difficult to find and spread out.  To help provide a central resource to the documentation this wiki page exists.
 
-# Standard Libraries
+# Node Standard Libraries
 | Information |
 |-------------|
 | [Javascript (general)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference) |
