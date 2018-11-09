@@ -10,11 +10,11 @@ Because the NodeJS and the NodeJS ecosystem (npmjs.org) provide a large number o
 # Common Libraries
 | Information | Docs | Notes |
 |-------------|------|-------|
-| ExpressJS | https://expressjs.com/en/4x/api.html | [![](https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png)](https://github.com/expressjs/express) | 
-| ReactJS | https://reactjs.org/docs/getting-started.html | https://github.com/facebook/react |
-| Sequelize ORM | http://docs.sequelizejs.com/ | https://github.com/sequelize/sequelize.git |
-| Lodash | https://lodash.com/docs/4.17.11 | https://github.com/lodash/lodash |
-| Winston Logging | https://github.com/winstonjs/winston/blob/2.x/README.md | https://github.com/winstonjs/winston/tree/2.x |
+| ExpressJS | https://expressjs.com/en/4x/api.html | [![](https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png =32x32)](https://github.com/expressjs/express) | 
+| ReactJS | https://reactjs.org/docs/getting-started.html | [![](https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png =32x32)](https://github.com/facebook/react) |
+| Sequelize ORM | http://docs.sequelizejs.com/ | [![](https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png =32x32)](https://github.com/sequelize/sequelize.git) |
+| Lodash | https://lodash.com/docs/4.17.11 | [![](https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png =32x32)](https://github.com/lodash/lodash) |
+| Winston Logging | https://github.com/winstonjs/winston/blob/2.x/README.md | [![](https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png =32x32)](https://github.com/winstonjs/winston/tree/2.x) |
 
 # Common Node Tooling Docs
 | Information | Docs | Git | Notes |
